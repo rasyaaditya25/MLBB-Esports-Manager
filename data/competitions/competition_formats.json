@@ -1,0 +1,591 @@
+{
+ "schemaVersion": 1,
+ "collectedAt": "2026-12-17",
+ "statusValues": [
+  "resmi",
+  "sekunder",
+  "belum_terverifikasi",
+  "tidak_tersedia",
+  "perlu_izin_aset"
+ ],
+ "formats": [
+  {
+   "id": "mpl-drr-hybrid6",
+   "name": "Double round robin + hybrid 6 tim",
+   "appliesTo": [
+    "mpl-id-s18",
+    "mpl-ph-s18",
+    "mpl-my-s18"
+   ],
+   "stages": [
+    {
+     "id": "regular",
+     "type": "round_robin",
+     "groups": 1,
+     "legs": 2,
+     "bestOf": 3,
+     "points": {
+      "mode": "match_win",
+      "win": 1,
+      "loss": 0
+     },
+     "qualifyPerGroup": 6
+    },
+    {
+     "id": "playoffs",
+     "type": "bracket",
+     "teams": 6,
+     "championMatch": "GF",
+     "matches": [
+      {
+       "id": "R1A",
+       "a": {
+        "seed": 3
+       },
+       "b": {
+        "seed": 6
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "R1B",
+       "a": {
+        "seed": 4
+       },
+       "b": {
+        "seed": 5
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF1",
+       "a": {
+        "seed": 1
+       },
+       "b": {
+        "winnerOf": "R1B"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF2",
+       "a": {
+        "seed": 2
+       },
+       "b": {
+        "winnerOf": "R1A"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBSF",
+       "a": {
+        "loserOf": "UBSF1"
+       },
+       "b": {
+        "loserOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBF",
+       "a": {
+        "winnerOf": "UBSF1"
+       },
+       "b": {
+        "winnerOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBF",
+       "a": {
+        "loserOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBSF"
+       },
+       "bestOf": 7
+      },
+      {
+       "id": "GF",
+       "a": {
+        "winnerOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBF"
+       },
+       "bestOf": 7
+      }
+     ]
+    }
+   ],
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Dot Esports – MPL ID S18",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Liquipedia – MPL PH S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Philippines/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Dot Esports – MPL PH S18",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "bo3.gg – pratinjau MPL MY S18",
+     "url": "https://bo3.gg/mlbb/articles/mpl-malaysia-season-18-preview",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Liquipedia – MPL MY S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "note": "Pasangan unggulan diturunkan dari hasil ID S18; untuk PH dan MY diasumsikan sama."
+  },
+  {
+   "id": "mpl-srr-hybrid6-3point",
+   "name": "Single round robin poin 3-2-1-0 + hybrid 6 tim",
+   "appliesTo": [
+    "mpl-mena-s10"
+   ],
+   "stages": [
+    {
+     "id": "regular",
+     "type": "round_robin",
+     "groups": 1,
+     "legs": 1,
+     "bestOf": 3,
+     "points": {
+      "mode": "series_score",
+      "2-0": 3,
+      "2-1": 2,
+      "1-2": 1,
+      "0-2": 0
+     },
+     "qualifyPerGroup": 6
+    },
+    {
+     "id": "playoffs",
+     "type": "bracket",
+     "teams": 6,
+     "championMatch": "GF",
+     "matches": [
+      {
+       "id": "R1A",
+       "a": {
+        "seed": 3
+       },
+       "b": {
+        "seed": 6
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "R1B",
+       "a": {
+        "seed": 4
+       },
+       "b": {
+        "seed": 5
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF1",
+       "a": {
+        "seed": 1
+       },
+       "b": {
+        "winnerOf": "R1B"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF2",
+       "a": {
+        "seed": 2
+       },
+       "b": {
+        "winnerOf": "R1A"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBSF",
+       "a": {
+        "loserOf": "UBSF1"
+       },
+       "b": {
+        "loserOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBF",
+       "a": {
+        "winnerOf": "UBSF1"
+       },
+       "b": {
+        "winnerOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBF",
+       "a": {
+        "loserOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBSF"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "GF",
+       "a": {
+        "winnerOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBF"
+       },
+       "bestOf": 7
+      }
+     ]
+    }
+   ],
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL MENA S10",
+     "url": "https://liquipedia.net/mobilelegends/MPL/MENA/Season_10",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "mpl-srr-hybrid6",
+   "name": "Single round robin + hybrid 6 tim",
+   "appliesTo": [
+    "mpl-kh-s11"
+   ],
+   "stages": [
+    {
+     "id": "regular",
+     "type": "round_robin",
+     "groups": 1,
+     "legs": 1,
+     "bestOf": 3,
+     "points": {
+      "mode": "match_win",
+      "win": 1,
+      "loss": 0
+     },
+     "qualifyPerGroup": 6
+    },
+    {
+     "id": "playoffs",
+     "type": "bracket",
+     "teams": 6,
+     "championMatch": "GF",
+     "matches": [
+      {
+       "id": "R1A",
+       "a": {
+        "seed": 3
+       },
+       "b": {
+        "seed": 6
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "R1B",
+       "a": {
+        "seed": 4
+       },
+       "b": {
+        "seed": 5
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF1",
+       "a": {
+        "seed": 1
+       },
+       "b": {
+        "winnerOf": "R1B"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBSF2",
+       "a": {
+        "seed": 2
+       },
+       "b": {
+        "winnerOf": "R1A"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBSF",
+       "a": {
+        "loserOf": "UBSF1"
+       },
+       "b": {
+        "loserOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "UBF",
+       "a": {
+        "winnerOf": "UBSF1"
+       },
+       "b": {
+        "winnerOf": "UBSF2"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "LBF",
+       "a": {
+        "loserOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBSF"
+       },
+       "bestOf": 5
+      },
+      {
+       "id": "GF",
+       "a": {
+        "winnerOf": "UBF"
+       },
+       "b": {
+        "winnerOf": "LBF"
+       },
+       "bestOf": 7
+      }
+     ]
+    }
+   ],
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL KH S11",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "note": "Judul halaman sumber menyebut double elimination, rincian menyebut hybrid."
+  },
+  {
+   "id": "mpl-groups-playoffs6",
+   "name": "2 grup x 5 + playoff 6 tim",
+   "appliesTo": [
+    "mpl-sg-s12"
+   ],
+   "stages": [
+    {
+     "id": "regular",
+     "type": "round_robin",
+     "groups": 2,
+     "legs": 2,
+     "bestOf": null,
+     "points": null,
+     "qualifyPerGroup": 3
+    },
+    {
+     "id": "playoffs",
+     "type": "bracket_unspecified",
+     "teams": 6
+    }
+   ],
+   "status": "belum_terverifikasi",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL SG S12",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Liquipedia – MPL SG S12 Regular Season",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "note": "Sumber bertentangan (Bo1 vs Bo2). Struktur bracket tidak diperoleh."
+  },
+  {
+   "id": "msc-2026",
+   "name": "Wild Card 3 fase, grup double elimination, knockout",
+   "appliesTo": [
+    "msc-2026"
+   ],
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "MOONTON – format MSC 2026",
+     "url": "https://en.moonton.com/news/341.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Wikipedia – MSC 2026",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "stages": [
+    {
+     "id": "wc_groups",
+     "type": "round_robin",
+     "groups": 2,
+     "groupSize": 5,
+     "legs": 1,
+     "bestOf": 1,
+     "advance": {
+      "1": "wc_final4",
+      "2": "wc_gauntlet_r2",
+      "3": "wc_gauntlet_r1",
+      "4": "wc_gauntlet_r1",
+      "5": "out"
+     }
+    },
+    {
+     "id": "wc_gauntlet",
+     "type": "cross_group_gauntlet",
+     "bestOf": 3,
+     "survivors": 2
+    },
+    {
+     "id": "wc_final4",
+     "type": "single_elimination",
+     "teams": 4,
+     "bestOf": 3,
+     "qualify": 1
+    },
+    {
+     "id": "group",
+     "type": "double_elimination_group",
+     "groups": 2,
+     "groupSize": 8,
+     "bestOf": 3,
+     "qualifyUpper": 2,
+     "qualifyLower": 2
+    },
+    {
+     "id": "knockout",
+     "type": "single_elimination",
+     "teams": 8,
+     "bestOf": 5,
+     "finalBestOf": 7,
+     "thirdPlaceMatch": true,
+     "seeding": "peraih upper bracket memilih lawan, urut waktu menang tercepat"
+    }
+   ],
+   "tiebreakers": [
+    "match_points",
+    "head_to_head",
+    "total_win_time",
+    "shortest_win",
+    "longest_win"
+   ]
+  },
+  {
+   "id": "m8",
+   "name": "Wild Card, Swiss, knockout double elimination",
+   "appliesTo": [
+    "m8"
+   ],
+   "status": "resmi",
+   "sources": [
+    {
+     "name": "MOONTON – format M8",
+     "url": "https://en.moonton.com/news/388.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "stages": [
+    {
+     "id": "wc_groups",
+     "type": "round_robin",
+     "groups": 2,
+     "groupSize": 5,
+     "legs": 1,
+     "bestOf": 1,
+     "advance": {
+      "1": "swiss",
+      "2": "wc_bracket",
+      "3": "wc_bracket",
+      "4": "out",
+      "5": "out"
+     }
+    },
+    {
+     "id": "wc_bracket",
+     "type": "single_elimination",
+     "teams": 4,
+     "bestOf": 5,
+     "qualify": 1,
+     "crossGroup": true
+    },
+    {
+     "id": "swiss",
+     "type": "swiss",
+     "teams": 16,
+     "rounds": 5,
+     "winsToAdvance": 3,
+     "lossesToExit": 3,
+     "bestOf": null
+    },
+    {
+     "id": "knockout",
+     "type": "double_elimination",
+     "teams": 8,
+     "openingBestOf": 3,
+     "laterBestOf": 5,
+     "finalBestOf": 7
+    }
+   ]
+  }
+ ],
+ "gameAssumptions": {
+  "_note": "ASUMSI SIMULASI, bukan fakta resmi",
+  "mplTiebreakers": [
+   "points",
+   "game_difference",
+   "head_to_head",
+   "tiebreak_match"
+  ],
+  "m8SwissBestOf": 3,
+  "sgRegularBestOf": 1
+ }
+}

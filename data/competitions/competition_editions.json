@@ -1,0 +1,555 @@
+{
+ "schemaVersion": 1,
+ "collectedAt": "2026-12-17",
+ "statusValues": [
+  "resmi",
+  "sekunder",
+  "belum_terverifikasi",
+  "tidak_tersedia",
+  "perlu_izin_aset"
+ ],
+ "editions": [
+  {
+   "id": "mpl-id-s18",
+   "competition": "MPL Indonesia",
+   "region": "Indonesia",
+   "season": 18,
+   "formatId": "mpl-drr-hybrid6",
+   "formatName": "Double round robin + hybrid 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Dot Esports – MPL ID S18",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Baidu Baike – MPL ID S18",
+     "url": "https://baike.baidu.com/en/item/MPL%20Indonesia%20Season%2018/7110195",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-08-14",
+     "2026-10-18"
+    ],
+    "playoffs": [
+     "2026-11-04",
+     "2026-11-08"
+    ]
+   },
+   "teamCount": 9,
+   "participants": [
+    "Team Liquid ID",
+    "Natus Vincere",
+    "Alter Ego",
+    "Bigetron by Vitality",
+    "EVOS",
+    "ONIC",
+    "Dewa United Esports",
+    "RRQ Hoshi",
+    "Geek Fam ID"
+   ],
+   "champion": "Bigetron by Vitality",
+   "runnerUp": "Natus Vincere",
+   "access": "tertutup"
+  },
+  {
+   "id": "mpl-ph-s18",
+   "competition": "MPL Philippines",
+   "region": "Filipina",
+   "season": 18,
+   "formatId": "mpl-drr-hybrid6",
+   "formatName": "Double round robin + hybrid 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL PH S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Philippines/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Dot Esports – MPL PH S18",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-08-21",
+     "2026-10-11"
+    ],
+    "playoffs": [
+     "2026-10-21",
+     "2026-10-25"
+    ]
+   },
+   "teamCount": 8,
+   "participants": [
+    "Team Liquid PH",
+    "Team Falcons PH",
+    "ONIC PH",
+    "Aurora Gaming PH",
+    "Omega Esports",
+    "TNC Pro Team",
+    "AP.Bren",
+    "Twisted Minds PH"
+   ],
+   "champion": "Aurora Gaming PH",
+   "runnerUp": "Team Falcons PH",
+   "access": "tertutup"
+  },
+  {
+   "id": "mpl-my-s18",
+   "competition": "MPL Malaysia",
+   "region": "Malaysia",
+   "season": 18,
+   "formatId": "mpl-drr-hybrid6",
+   "formatName": "Double round robin + hybrid 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "MOONTON – MPL MY Season 18",
+     "url": "https://en.moonton.com/news/363.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "bo3.gg – pratinjau MPL MY S18",
+     "url": "https://bo3.gg/mlbb/articles/mpl-malaysia-season-18-preview",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Liquipedia – MPL MY S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-08-14",
+     "2026-10-18"
+    ],
+    "playoffs": null
+   },
+   "teamCount": 8,
+   "participants": [
+    "Selangor Red Giants",
+    "Team Rey",
+    "Team Vamos",
+    "Bigetron MY by VIT",
+    "Team Flash",
+    "Invictus Gaming",
+    "AC Esports",
+    "RRQ Tora"
+   ],
+   "champion": "Selangor Red Giants",
+   "runnerUp": "Team Rey",
+   "access": "tertutup (8 tim mitra)"
+  },
+  {
+   "id": "mpl-mena-s10",
+   "competition": "MPL MENA",
+   "region": "MENA",
+   "season": 10,
+   "formatId": "mpl-srr-hybrid6-3point",
+   "formatName": "Single round robin poin 3-2-1-0 + hybrid 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL MENA S10",
+     "url": "https://liquipedia.net/mobilelegends/MPL/MENA/Season_10",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "MOONTON – MPL MENA S10 dan Qiddiya",
+     "url": "https://en.moonton.com/news/389.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-09-11",
+     "2026-10-03"
+    ],
+    "playoffs": [
+     "2026-10-09",
+     "2026-10-23"
+    ]
+   },
+   "teamCount": null,
+   "participants": null,
+   "champion": "Team Falcons",
+   "runnerUp": "Titan Esports Club",
+   "access": "tidak tersedia"
+  },
+  {
+   "id": "mpl-kh-s11",
+   "competition": "MPL Cambodia",
+   "region": "Kamboja",
+   "season": 11,
+   "formatId": "mpl-srr-hybrid6",
+   "formatName": "Single round robin + hybrid 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL KH S11",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-09-18",
+     "2026-11-01"
+    ],
+    "playoffs": [
+     "2026-11-12",
+     "2026-11-15"
+    ]
+   },
+   "teamCount": 10,
+   "participants": null,
+   "champion": null,
+   "runnerUp": null,
+   "access": "tidak tersedia"
+  },
+  {
+   "id": "mpl-sg-s12",
+   "competition": "MPL Singapore",
+   "region": "Singapura",
+   "season": 12,
+   "formatId": "mpl-groups-playoffs6",
+   "formatName": "2 grup x 5 + playoff 6 tim",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MPL SG S12",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Liquipedia – MPL SG S12 Regular Season",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "regular": [
+     "2026-10-17",
+     "2026-10-18"
+    ],
+    "playoffs": [
+     "2026-10-23",
+     "2026-10-25"
+    ]
+   },
+   "teamCount": 10,
+   "participants": null,
+   "champion": null,
+   "runnerUp": null,
+   "access": "kualifikasi terbuka (4 slot) + 6 tim dari musim sebelumnya"
+  },
+  {
+   "id": "mct-sea-2026",
+   "competition": "MLBB Championship Tour SEA",
+   "region": "Asia Tenggara",
+   "season": 2026,
+   "formatId": null,
+   "formatName": "4 grup, Last Chance Bo1, knockout",
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "sources": [
+    {
+     "name": "MOONTON – MCT SEA",
+     "url": "https://en.moonton.com/news/362.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "event": [
+     "2026-12-09",
+     "2026-12-13"
+    ]
+   },
+   "teamCount": 12,
+   "outputs": [
+    {
+     "place": [
+      1,
+      2
+     ],
+     "to": "m8-main"
+    },
+    {
+     "place": [
+      3,
+      4
+     ],
+     "to": "m8-wildcard"
+    }
+   ]
+  },
+  {
+   "id": "msc-2026",
+   "competition": "MLBB Mid Season Cup",
+   "region": "Internasional",
+   "season": 2026,
+   "formatId": "msc-2026",
+   "formatName": "Wild Card 3 fase, grup double elimination, knockout",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Wikipedia – MSC 2026",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "MOONTON – format MSC 2026",
+     "url": "https://en.moonton.com/news/341.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "event": [
+     "2026-07-01",
+     "2026-08-01"
+    ]
+   },
+   "host": "Paris",
+   "teamCount": 25,
+   "slots": {
+    "main": {
+     "MPL ID": 2,
+     "MPL PH": 2,
+     "MPL MY": 2,
+     "MPL SG": 1,
+     "MPL KH": 1,
+     "MSL Myanmar": 1,
+     "MPL MENA": 1,
+     "MTC Turkiye": 1,
+     "MCC (EECA)": 1,
+     "MCT East Asia": 1,
+     "MCT Americas": 1,
+     "MLMS India": 1
+    },
+    "wildcard": {
+     "MSL Thailand": 1,
+     "MCC Mekong": 1,
+     "MPL MENA": 1,
+     "MTC Turkiye": 1,
+     "MEC Europe": 1,
+     "MCC (EECA)": 1,
+     "MCT East Asia": 3,
+     "MCT Americas": 1
+    },
+    "fromWildcardToMain": 1
+   },
+   "champion": "Team Spirit",
+   "runnerUp": "Yangon Galacticos"
+  },
+  {
+   "id": "m8",
+   "competition": "M8 World Championship",
+   "region": "Internasional",
+   "season": "M8",
+   "formatId": "m8",
+   "formatName": "Wild Card, Swiss, knockout double elimination",
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "sources": [
+    {
+     "name": "MOONTON – format M8",
+     "url": "https://en.moonton.com/news/388.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "MOONTON – MCT SEA",
+     "url": "https://en.moonton.com/news/362.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "MOONTON – MPL MY Season 18",
+     "url": "https://en.moonton.com/news/363.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "MLBBHub – M8 (merujuk rilis MOONTON)",
+     "url": "https://mlbbhub.com/mpl/m8",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "wildcard": [
+     "2026-12-17",
+     "2026-12-20"
+    ],
+    "swiss": [
+     "2027-01-03",
+     "2027-01-10"
+    ],
+    "knockout": [
+     "2027-01-14",
+     "2027-01-19"
+    ],
+    "final": [
+     "2027-01-23",
+     "2027-01-23"
+    ]
+   },
+   "host": "Bangkok; Istanbul",
+   "teamCount": 23,
+   "slotsStatus": "sekunder",
+   "slots": {
+    "main": {
+     "MPL ID": 2,
+     "MPL PH": 2,
+     "MPL MY": 2,
+     "MCT SEA": 2,
+     "EMEA": 2,
+     "EECA": 1,
+     "MCT East Asia": 1,
+     "MCT Americas": 1
+    },
+    "wildcard": {
+     "SEA": 3,
+     "EMEA": 2,
+     "EECA": 2,
+     "MCT East Asia": 2,
+     "MCT Americas": 1
+    },
+    "fromWildcardToMain": 3
+   },
+   "champion": null,
+   "runnerUp": null
+  },
+  {
+   "id": "msc-2027",
+   "competition": "MLBB Mid Season Cup",
+   "region": "Internasional",
+   "season": 2027,
+   "formatId": null,
+   "formatName": "Belum diumumkan",
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "sources": [
+    {
+     "name": "MOONTON – Title Defender MSC 2027",
+     "url": "https://en.moonton.com/news/361.html",
+     "status": "resmi",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": null,
+   "rules": [
+    "Juara MSC 2026 mendapat slot main stage; jika lolos lewat region, slot turun ke tim berikutnya",
+    "Runner-up MSC 2026 mendapat slot Wild Card dengan aturan pengalihan yang sama"
+   ]
+  },
+  {
+   "id": "msc-2025",
+   "competition": "MLBB Mid Season Cup",
+   "region": "Internasional",
+   "season": 2025,
+   "formatId": null,
+   "formatName": "Wild Card + 4 grup GSL, knockout single elimination",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Wikipedia – MSC 2025",
+     "url": "https://en.wikipedia.org/wiki/2025_MLBB_Mid_Season_Cup",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "name": "Wikipedia – MSC 2026",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "event": [
+     "2025-07-10",
+     "2025-08-02"
+    ]
+   },
+   "host": "Riyadh",
+   "teamCount": 23
+  },
+  {
+   "id": "m7",
+   "competition": "M7 World Championship",
+   "region": "Internasional",
+   "season": "M7",
+   "formatId": null,
+   "formatName": "Wild Card round robin, Swiss, knockout double elimination",
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Wikipedia – M7",
+     "url": "https://en.wikipedia.org/wiki/MLBB_M7_World_Championship",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "dates": {
+    "event": [
+     "2026-01-03",
+     "2026-01-25"
+    ]
+   },
+   "host": "Jakarta",
+   "teamCount": 22
+  }
+ ],
+ "discontinued": [
+  {
+   "competition": "MPL LATAM",
+   "replacedBy": "MCT Americas",
+   "status": "sekunder",
+   "sources": [
+    {
+     "name": "Liquipedia – MCT AMER 2026",
+     "url": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_1",
+     "status": "sekunder",
+     "collectedAt": "2026-12-17"
+    }
+   ]
+  }
+ ]
+}
