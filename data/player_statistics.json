@@ -1,0 +1,2549 @@
+{
+ "schemaVersion": 1,
+ "collectedAt": "2026-12-17",
+ "statusValues": [
+  "resmi",
+  "sekunder",
+  "belum_terverifikasi",
+  "tidak_tersedia",
+  "perlu_izin_aset"
+ ],
+ "teamStatistics": [
+  {
+   "id": "st-btr-id18-team",
+   "type": "team_season",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 843,
+   "deaths": 745,
+   "assists": 2200,
+   "gold": 3502761,
+   "damage": 14599948,
+   "lords": 78,
+   "tortoises": 88,
+   "towers": 372,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-evos-id18-team",
+   "type": "team_season",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 503,
+   "deaths": 492,
+   "assists": 1288,
+   "gold": 2358052,
+   "damage": 9571398,
+   "lords": 53,
+   "tortoises": 70,
+   "towers": 218,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-rrq-id18-team",
+   "type": "team_season",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 369,
+   "deaths": 586,
+   "assists": 951,
+   "gold": 2065362,
+   "damage": 8287510,
+   "lords": 39,
+   "tortoises": 56,
+   "towers": 182,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-onic-id-id18-team",
+   "type": "team_season",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 473,
+   "deaths": 478,
+   "assists": 1280,
+   "gold": 2310749,
+   "damage": 9145716,
+   "lords": 53,
+   "tortoises": 54,
+   "towers": 230,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-ae-id18-team",
+   "type": "team_season",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 615,
+   "deaths": 579,
+   "assists": 1475,
+   "gold": 2407119,
+   "damage": 10292141,
+   "lords": 59,
+   "tortoises": 71,
+   "towers": 277,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-geek-id-id18-team",
+   "type": "team_season",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 422,
+   "deaths": 522,
+   "assists": 1065,
+   "gold": 1881944,
+   "damage": 7841104,
+   "lords": 31,
+   "tortoises": 50,
+   "towers": 164,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-dewa-id18-team",
+   "type": "team_season",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 407,
+   "deaths": 486,
+   "assists": 1032,
+   "gold": 1779350,
+   "damage": 7562569,
+   "lords": 39,
+   "tortoises": 53,
+   "towers": 174,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-tlid-id18-team",
+   "type": "team_season",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 606,
+   "deaths": 499,
+   "assists": 1595,
+   "gold": 2644312,
+   "damage": 10852558,
+   "lords": 75,
+   "tortoises": 96,
+   "towers": 333,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-navi-id18-team",
+   "type": "team_season",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "kills": 598,
+   "deaths": 452,
+   "assists": 1528,
+   "gold": 2894144,
+   "damage": 11414412,
+   "lords": 75,
+   "tortoises": 96,
+   "towers": 334,
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  }
+ ],
+ "awards": [
+  {
+   "id": "aw-id18-mvp",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "MVP Regular Season",
+   "playerNickname": "Kevin",
+   "playerId": "pl-tlid-kevin",
+   "orgId": "tlid",
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    },
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-id18-mip",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "Most Improved Player",
+   "playerNickname": "Kevin",
+   "playerId": "pl-tlid-kevin",
+   "orgId": "tlid",
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    },
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-id18-rookie",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "Rookie of the Season",
+   "playerNickname": "Joshuaa",
+   "playerId": "pl-navi-joshuaa",
+   "orgId": "navi",
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    },
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": "Nama ditulis Joshua/Joshuaa/JOSHUAA di sumber berbeda"
+  },
+  {
+   "id": "aw-id18-1t-aran",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "First Team of the Season",
+   "playerNickname": "Aran",
+   "playerId": "pl-tlid-aran",
+   "orgId": "tlid",
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    },
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-id18-1t-joshuaa",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "First Team of the Season",
+   "playerNickname": "Joshuaa",
+   "playerId": "pl-navi-joshuaa",
+   "orgId": "navi",
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    },
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-id18-2t-kevin",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "Second Team of the Season",
+   "playerNickname": "Kevin",
+   "playerId": "pl-tlid-kevin",
+   "orgId": "tlid",
+   "sources": [
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-id18-2t-drichel",
+   "type": "award",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "award": "Second Team of the Season",
+   "playerNickname": "Drichel",
+   "playerId": "pl-tlid-drichel",
+   "orgId": "tlid",
+   "sources": [
+    {
+     "id": "lq_id",
+     "name": "Liquipedia – MPL ID S18",
+     "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-ph18-mvp",
+   "type": "award",
+   "competition": "MPL Philippines",
+   "season": "S18",
+   "award": "Season MVP",
+   "playerNickname": "Jaypee",
+   "playerId": "pl-tlph-jaypee",
+   "orgId": "tlph",
+   "sources": [
+    {
+     "id": "wk_ph",
+     "name": "Wikipedia – 2026 MPL Philippines season",
+     "url": "https://en.wikipedia.org/wiki/2026_MPL_Philippines_season",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-ph18-fmvp",
+   "type": "award",
+   "competition": "MPL Philippines",
+   "season": "S18",
+   "award": "Finals MVP",
+   "playerNickname": "Domeng",
+   "playerId": "pl-rora-ph-domeng",
+   "orgId": "rora-ph",
+   "sources": [
+    {
+     "id": "wk_ph",
+     "name": "Wikipedia – 2026 MPL Philippines season",
+     "url": "https://en.wikipedia.org/wiki/2026_MPL_Philippines_season",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-ph17-mvp",
+   "type": "award",
+   "competition": "MPL Philippines",
+   "season": "S17",
+   "award": "Season MVP",
+   "playerNickname": "KarlTzy",
+   "playerId": "pl-tlph-karltzy",
+   "orgId": "tlph",
+   "sources": [
+    {
+     "id": "wk_ph",
+     "name": "Wikipedia – 2026 MPL Philippines season",
+     "url": "https://en.wikipedia.org/wiki/2026_MPL_Philippines_season",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  },
+  {
+   "id": "aw-ph17-fmvp",
+   "type": "award",
+   "competition": "MPL Philippines",
+   "season": "S17",
+   "award": "Finals MVP",
+   "playerNickname": "Sanford",
+   "playerId": "pl-tlph-sanford",
+   "orgId": "tlph",
+   "sources": [
+    {
+     "id": "wk_ph",
+     "name": "Wikipedia – 2026 MPL Philippines season",
+     "url": "https://en.wikipedia.org/wiki/2026_MPL_Philippines_season",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "note": null
+  }
+ ],
+ "playerStatistics": [
+  {
+   "id": "st-pl-btr-morenooo-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-morenooo",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 67,
+   "kills": 155,
+   "deaths": 109,
+   "assists": 505,
+   "avgKda": 6.06,
+   "killParticipationPct": 78,
+   "derived": {
+    "avgKills": 2.31,
+    "avgDeaths": 1.63,
+    "avgAssists": 7.54
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-btr-emann-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-emann",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 67,
+   "kills": 184,
+   "deaths": 127,
+   "assists": 343,
+   "avgKda": 4.15,
+   "killParticipationPct": 63,
+   "derived": {
+    "avgKills": 2.75,
+    "avgDeaths": 1.9,
+    "avgAssists": 5.12
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-btr-finn-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-finn",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 67,
+   "kills": 68,
+   "deaths": 163,
+   "assists": 593,
+   "avgKda": 4.06,
+   "killParticipationPct": 78,
+   "derived": {
+    "avgKills": 1.01,
+    "avgDeaths": 2.43,
+    "avgAssists": 8.85
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-btr-nnael-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-nnael",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 67,
+   "kills": 305,
+   "deaths": 165,
+   "assists": 332,
+   "avgKda": 3.86,
+   "killParticipationPct": 76,
+   "derived": {
+    "avgKills": 4.55,
+    "avgDeaths": 2.46,
+    "avgAssists": 4.96
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-btr-shogun-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-shogun",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 67,
+   "kills": 131,
+   "deaths": 181,
+   "assists": 427,
+   "avgKda": 3.08,
+   "killParticipationPct": 66,
+   "derived": {
+    "avgKills": 1.96,
+    "avgDeaths": 2.7,
+    "avgAssists": 6.37
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-btr-miguel-id18",
+   "type": "player_season",
+   "playerId": "pl-btr-miguel",
+   "orgId": "btr",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-alberttt-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-alberttt",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 40,
+   "kills": 163,
+   "deaths": 71,
+   "assists": 181,
+   "avgKda": 4.85,
+   "killParticipationPct": 81,
+   "derived": {
+    "avgKills": 4.08,
+    "avgDeaths": 1.77,
+    "avgAssists": 4.53
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-erlan-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-erlan",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 45,
+   "kills": 118,
+   "deaths": 64,
+   "assists": 183,
+   "avgKda": 4.7,
+   "killParticipationPct": 60,
+   "derived": {
+    "avgKills": 2.62,
+    "avgDeaths": 1.42,
+    "avgAssists": 4.07
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-vell-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-vell",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 10,
+   "kills": 22,
+   "deaths": 17,
+   "assists": 56,
+   "avgKda": 4.59,
+   "killParticipationPct": 66,
+   "derived": {
+    "avgKills": 2.2,
+    "avgDeaths": 1.7,
+    "avgAssists": 5.6
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-muezza-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-muezza",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 33,
+   "kills": 22,
+   "deaths": 116,
+   "assists": 274,
+   "avgKda": 2.55,
+   "killParticipationPct": 80,
+   "derived": {
+    "avgKills": 0.67,
+    "avgDeaths": 3.52,
+    "avgAssists": 8.3
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-rendyyy-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-rendyyy",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 40,
+   "kills": 82,
+   "deaths": 116,
+   "assists": 200,
+   "avgKda": 2.43,
+   "killParticipationPct": 61,
+   "derived": {
+    "avgKills": 2.05,
+    "avgDeaths": 2.9,
+    "avgAssists": 5.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-drianw-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-drianw",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 5,
+   "kills": 11,
+   "deaths": 6,
+   "assists": 20,
+   "avgKda": 5.17,
+   "killParticipationPct": 79,
+   "derived": {
+    "avgKills": 2.2,
+    "avgDeaths": 1.2,
+    "avgAssists": 4.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-id-ryzaa-id18",
+   "type": "player_season",
+   "playerId": "pl-id-ryzaa",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 40,
+   "kills": 75,
+   "deaths": 74,
+   "assists": 281,
+   "avgKda": 4.81,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 1.88,
+    "avgDeaths": 1.85,
+    "avgAssists": 7.03
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-evos-egatzy-id18",
+   "type": "player_season",
+   "playerId": "pl-evos-egatzy",
+   "orgId": "evos",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 12,
+   "kills": 10,
+   "deaths": 28,
+   "assists": 93,
+   "avgKda": 3.68,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 0.83,
+    "avgDeaths": 2.33,
+    "avgAssists": 7.75
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-hajirin-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-hajirin",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 37,
+   "kills": 57,
+   "deaths": 99,
+   "assists": 217,
+   "avgKda": 2.77,
+   "killParticipationPct": 79,
+   "derived": {
+    "avgKills": 1.54,
+    "avgDeaths": 2.68,
+    "avgAssists": 5.86
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-said-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-said",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 39,
+   "kills": 33,
+   "deaths": 127,
+   "assists": 240,
+   "avgKda": 2.15,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 0.85,
+    "avgDeaths": 3.26,
+    "avgAssists": 6.15
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-joshua-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-joshua",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 41,
+   "kills": 57,
+   "deaths": 132,
+   "assists": 190,
+   "avgKda": 1.87,
+   "killParticipationPct": 67,
+   "derived": {
+    "avgKills": 1.39,
+    "avgDeaths": 3.22,
+    "avgAssists": 4.63
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-demonkite-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-demonkite",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 18,
+   "kills": 42,
+   "deaths": 35,
+   "assists": 57,
+   "avgKda": 2.83,
+   "killParticipationPct": 73,
+   "derived": {
+    "avgKills": 2.33,
+    "avgDeaths": 1.94,
+    "avgAssists": 3.17
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-arthur-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-arthur",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 35,
+   "kills": 100,
+   "deaths": 90,
+   "assists": 99,
+   "avgKda": 2.21,
+   "killParticipationPct": 63,
+   "derived": {
+    "avgKills": 2.86,
+    "avgDeaths": 2.57,
+    "avgAssists": 2.83
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-habil-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-habil",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 6,
+   "kills": 10,
+   "deaths": 13,
+   "assists": 24,
+   "avgKda": 2.62,
+   "killParticipationPct": 62,
+   "derived": {
+    "avgKills": 1.67,
+    "avgDeaths": 2.17,
+    "avgAssists": 4.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-clayyy-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-clayyy",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 4,
+   "kills": 5,
+   "deaths": 10,
+   "assists": 16,
+   "avgKda": 2.1,
+   "killParticipationPct": 88,
+   "derived": {
+    "avgKills": 1.25,
+    "avgDeaths": 2.5,
+    "avgAssists": 4.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-excellent99-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-excellent99",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 2,
+   "kills": 1,
+   "deaths": 16,
+   "assists": 5,
+   "avgKda": 0.38,
+   "killParticipationPct": 40,
+   "derived": {
+    "avgKills": 0.5,
+    "avgDeaths": 8.0,
+    "avgAssists": 2.5
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-rrq-faviannn-id18",
+   "type": "player_season",
+   "playerId": "pl-rrq-faviannn",
+   "orgId": "rrq",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 23,
+   "kills": 64,
+   "deaths": 64,
+   "assists": 103,
+   "avgKda": 2.61,
+   "killParticipationPct": 71,
+   "derived": {
+    "avgKills": 2.78,
+    "avgDeaths": 2.78,
+    "avgAssists": 4.48
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-kiboy-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-kiboy",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 44,
+   "kills": 28,
+   "deaths": 138,
+   "assists": 334,
+   "avgKda": 2.62,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 0.64,
+    "avgDeaths": 3.14,
+    "avgAssists": 7.59
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-sanz-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-sanz",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 17,
+   "kills": 38,
+   "deaths": 24,
+   "assists": 103,
+   "avgKda": 5.88,
+   "killParticipationPct": 81,
+   "derived": {
+    "avgKills": 2.24,
+    "avgDeaths": 1.41,
+    "avgAssists": 6.06
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-kairi-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-kairi",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 44,
+   "kills": 177,
+   "deaths": 79,
+   "assists": 192,
+   "avgKda": 4.67,
+   "killParticipationPct": 78,
+   "derived": {
+    "avgKills": 4.02,
+    "avgDeaths": 1.8,
+    "avgAssists": 4.36
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-lutpi-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-lutpi",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 44,
+   "kills": 45,
+   "deaths": 122,
+   "assists": 267,
+   "avgKda": 2.56,
+   "killParticipationPct": 66,
+   "derived": {
+    "avgKills": 1.02,
+    "avgDeaths": 2.77,
+    "avgAssists": 6.07
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-kelra-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-kelra",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 44,
+   "kills": 125,
+   "deaths": 59,
+   "assists": 203,
+   "avgKda": 5.56,
+   "killParticipationPct": 69,
+   "derived": {
+    "avgKills": 2.84,
+    "avgDeaths": 1.34,
+    "avgAssists": 4.61
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-ssamuel-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-ssamuel",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 5,
+   "kills": 8,
+   "deaths": 18,
+   "assists": 28,
+   "avgKda": 2.0,
+   "killParticipationPct": 65,
+   "derived": {
+    "avgKills": 1.6,
+    "avgDeaths": 3.6,
+    "avgAssists": 5.6
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-onic-id-killuaa-id18",
+   "type": "player_season",
+   "playerId": "pl-onic-id-killuaa",
+   "orgId": "onic-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 22,
+   "kills": 52,
+   "deaths": 38,
+   "assists": 153,
+   "avgKda": 5.39,
+   "killParticipationPct": 84,
+   "derived": {
+    "avgKills": 2.36,
+    "avgDeaths": 1.73,
+    "avgAssists": 6.95
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-nino-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-nino",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 49,
+   "kills": 81,
+   "deaths": 124,
+   "assists": 292,
+   "avgKda": 3.01,
+   "killParticipationPct": 61,
+   "derived": {
+    "avgKills": 1.65,
+    "avgDeaths": 2.53,
+    "avgAssists": 5.96
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-dingarai-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-dingarai",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 49,
+   "kills": 194,
+   "deaths": 100,
+   "assists": 194,
+   "avgKda": 3.88,
+   "killParticipationPct": 63,
+   "derived": {
+    "avgKills": 3.96,
+    "avgDeaths": 2.04,
+    "avgAssists": 3.96
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-alexander-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-alexander",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 49,
+   "kills": 47,
+   "deaths": 128,
+   "assists": 373,
+   "avgKda": 3.28,
+   "killParticipationPct": 68,
+   "derived": {
+    "avgKills": 0.96,
+    "avgDeaths": 2.61,
+    "avgAssists": 7.61
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-dalvin-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-dalvin",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 49,
+   "kills": 106,
+   "deaths": 107,
+   "assists": 369,
+   "avgKda": 4.44,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 2.16,
+    "avgDeaths": 2.18,
+    "avgAssists": 7.53
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-halim-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-halim",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-reyy-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-reyy",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-ae-affan-id18",
+   "type": "player_season",
+   "playerId": "pl-ae-affan",
+   "orgId": "ae",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 49,
+   "kills": 187,
+   "deaths": 120,
+   "assists": 247,
+   "avgKda": 3.62,
+   "killParticipationPct": 71,
+   "derived": {
+    "avgKills": 3.82,
+    "avgDeaths": 2.45,
+    "avgAssists": 5.04
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-aboyy-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-aboyy",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 39,
+   "kills": 83,
+   "deaths": 85,
+   "assists": 257,
+   "avgKda": 4.0,
+   "killParticipationPct": 81,
+   "derived": {
+    "avgKills": 2.13,
+    "avgDeaths": 2.18,
+    "avgAssists": 6.59
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-kennzyyskie-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-kennzyyskie",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 39,
+   "kills": 140,
+   "deaths": 92,
+   "assists": 150,
+   "avgKda": 3.15,
+   "killParticipationPct": 69,
+   "derived": {
+    "avgKills": 3.59,
+    "avgDeaths": 2.36,
+    "avgAssists": 3.85
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-nazara-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-nazara",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 15,
+   "kills": 33,
+   "deaths": 36,
+   "assists": 53,
+   "avgKda": 2.39,
+   "killParticipationPct": 67,
+   "derived": {
+    "avgKills": 2.2,
+    "avgDeaths": 2.4,
+    "avgAssists": 3.53
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-marcel-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-marcel",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 31,
+   "kills": 44,
+   "deaths": 104,
+   "assists": 166,
+   "avgKda": 2.02,
+   "killParticipationPct": 61,
+   "derived": {
+    "avgKills": 1.42,
+    "avgDeaths": 3.35,
+    "avgAssists": 5.35
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-audytzy-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-audytzy",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 11,
+   "kills": 5,
+   "deaths": 33,
+   "assists": 71,
+   "avgKda": 2.3,
+   "killParticipationPct": 75,
+   "derived": {
+    "avgKills": 0.45,
+    "avgDeaths": 3.0,
+    "avgAssists": 6.45
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-febriii-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-febriii",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 8,
+   "kills": 3,
+   "deaths": 25,
+   "assists": 45,
+   "avgKda": 1.92,
+   "killParticipationPct": 61,
+   "derived": {
+    "avgKills": 0.38,
+    "avgDeaths": 3.12,
+    "avgAssists": 5.62
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-frenzyy-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-frenzyy",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 28,
+   "kills": 14,
+   "deaths": 83,
+   "assists": 205,
+   "avgKda": 2.64,
+   "killParticipationPct": 68,
+   "derived": {
+    "avgKills": 0.5,
+    "avgDeaths": 2.96,
+    "avgAssists": 7.32
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-geek-id-maykidss-id18",
+   "type": "player_season",
+   "playerId": "pl-geek-id-maykidss",
+   "orgId": "geek-id",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 24,
+   "kills": 100,
+   "deaths": 64,
+   "assists": 118,
+   "avgKda": 3.41,
+   "killParticipationPct": 74,
+   "derived": {
+    "avgKills": 4.17,
+    "avgDeaths": 2.67,
+    "avgAssists": 4.92
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-octa-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-octa",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 39,
+   "kills": 58,
+   "deaths": 60,
+   "assists": 250,
+   "avgKda": 5.13,
+   "killParticipationPct": 76,
+   "derived": {
+    "avgKills": 1.49,
+    "avgDeaths": 1.54,
+    "avgAssists": 6.41
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-maybeee-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-maybeee",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 39,
+   "kills": 93,
+   "deaths": 60,
+   "assists": 154,
+   "avgKda": 4.12,
+   "killParticipationPct": 61,
+   "derived": {
+    "avgKills": 2.38,
+    "avgDeaths": 1.54,
+    "avgAssists": 3.95
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-qinn-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-qinn",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 39,
+   "kills": 83,
+   "deaths": 124,
+   "assists": 202,
+   "avgKda": 2.3,
+   "killParticipationPct": 70,
+   "derived": {
+    "avgKills": 2.13,
+    "avgDeaths": 3.18,
+    "avgAssists": 5.18
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-kayn-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-kayn",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 9,
+   "kills": 23,
+   "deaths": 26,
+   "assists": 29,
+   "avgKda": 2.0,
+   "killParticipationPct": 63,
+   "derived": {
+    "avgKills": 2.56,
+    "avgDeaths": 2.89,
+    "avgAssists": 3.22
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-itoshikesu-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-itoshikesu",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 16,
+   "kills": 4,
+   "deaths": 60,
+   "assists": 106,
+   "avgKda": 1.83,
+   "killParticipationPct": 66,
+   "derived": {
+    "avgKills": 0.25,
+    "avgDeaths": 3.75,
+    "avgAssists": 6.62
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-rulgood-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-rulgood",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-hazle-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-hazle",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 30,
+   "kills": 134,
+   "deaths": 78,
+   "assists": 132,
+   "avgKda": 3.41,
+   "killParticipationPct": 82,
+   "derived": {
+    "avgKills": 4.47,
+    "avgDeaths": 2.6,
+    "avgAssists": 4.4
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-dewa-shanee-id18",
+   "type": "player_season",
+   "playerId": "pl-dewa-shanee",
+   "orgId": "dewa",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 23,
+   "kills": 12,
+   "deaths": 78,
+   "assists": 159,
+   "avgKda": 2.19,
+   "killParticipationPct": 71,
+   "derived": {
+    "avgKills": 0.52,
+    "avgDeaths": 3.39,
+    "avgAssists": 6.91
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-aran-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-aran",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 53,
+   "kills": 78,
+   "deaths": 97,
+   "assists": 318,
+   "avgKda": 4.08,
+   "killParticipationPct": 65,
+   "derived": {
+    "avgKills": 1.47,
+    "avgDeaths": 1.83,
+    "avgAssists": 6.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-kevin-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-kevin",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 53,
+   "kills": 226,
+   "deaths": 113,
+   "assists": 246,
+   "avgKda": 4.18,
+   "killParticipationPct": 78,
+   "derived": {
+    "avgKills": 4.26,
+    "avgDeaths": 2.13,
+    "avgAssists": 4.64
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-drichel-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-drichel",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 53,
+   "kills": 105,
+   "deaths": 74,
+   "assists": 368,
+   "avgKda": 6.39,
+   "killParticipationPct": 78,
+   "derived": {
+    "avgKills": 1.98,
+    "avgDeaths": 1.4,
+    "avgAssists": 6.94
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-lyoni-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-lyoni",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 53,
+   "kills": 51,
+   "deaths": 147,
+   "assists": 413,
+   "avgKda": 3.16,
+   "killParticipationPct": 77,
+   "derived": {
+    "avgKills": 0.96,
+    "avgDeaths": 2.77,
+    "avgAssists": 7.79
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-keven-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-keven",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 53,
+   "kills": 146,
+   "deaths": 68,
+   "assists": 250,
+   "avgKda": 5.82,
+   "killParticipationPct": 65,
+   "derived": {
+    "avgKills": 2.75,
+    "avgDeaths": 1.28,
+    "avgAssists": 4.72
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-tlid-anaver-id18",
+   "type": "player_season",
+   "playerId": "pl-tlid-anaver",
+   "orgId": "tlid",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-karss-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-karss",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 53,
+   "kills": 77,
+   "deaths": 107,
+   "assists": 318,
+   "avgKda": 3.69,
+   "killParticipationPct": 66,
+   "derived": {
+    "avgKills": 1.45,
+    "avgDeaths": 2.02,
+    "avgAssists": 6.0
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-aprho-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-aprho",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "roam",
+   "games": 53,
+   "kills": 48,
+   "deaths": 112,
+   "assists": 397,
+   "avgKda": 3.97,
+   "killParticipationPct": 74,
+   "derived": {
+    "avgKills": 0.91,
+    "avgDeaths": 2.11,
+    "avgAssists": 7.49
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-andoryuuu-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-andoryuuu",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 12,
+   "kills": 43,
+   "deaths": 27,
+   "assists": 50,
+   "avgKda": 3.44,
+   "killParticipationPct": 84,
+   "derived": {
+    "avgKills": 3.58,
+    "avgDeaths": 2.25,
+    "avgAssists": 4.17
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-zeonn-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-zeonn",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "gold",
+   "games": 53,
+   "kills": 123,
+   "deaths": 54,
+   "assists": 232,
+   "avgKda": 6.57,
+   "killParticipationPct": 59,
+   "derived": {
+    "avgKills": 2.32,
+    "avgDeaths": 1.02,
+    "avgAssists": 4.38
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-jiizee-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-jiizee",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "mid",
+   "games": 53,
+   "kills": 122,
+   "deaths": 68,
+   "assists": 348,
+   "avgKda": 6.91,
+   "killParticipationPct": 79,
+   "derived": {
+    "avgKills": 2.3,
+    "avgDeaths": 1.28,
+    "avgAssists": 6.57
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-febbb-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-febbb",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "exp",
+   "games": 0,
+   "kills": 0,
+   "deaths": 0,
+   "assists": 0,
+   "avgKda": 0,
+   "killParticipationPct": 0,
+   "derived": {
+    "avgKills": null,
+    "avgDeaths": null,
+    "avgAssists": null
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  },
+  {
+   "id": "st-pl-navi-joshuaa-id18",
+   "type": "player_season",
+   "playerId": "pl-navi-joshuaa",
+   "orgId": "navi",
+   "competition": "MPL Indonesia",
+   "season": "S18",
+   "scope": "reguler + playoff (akumulasi; total game tim cocok dengan hitungan seri)",
+   "lane": "jungle",
+   "games": 41,
+   "kills": 185,
+   "deaths": 84,
+   "assists": 183,
+   "avgKda": 4.38,
+   "killParticipationPct": 76,
+   "derived": {
+    "avgKills": 4.51,
+    "avgDeaths": 2.05,
+    "avgAssists": 4.46
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi"
+  }
+ ]
+}

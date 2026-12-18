@@ -35,3 +35,21 @@ Dikumpulkan 17 Desember 2026. Status: **resmi** = diterbitkan MOONTON; **sekunde
 
 ## Aset
 Kebijakan resmi MOONTON untuk proyek penggemar **tidak ditemukan** dalam pencarian ini. Semua logo, foto pemain, dan gambar hero berstatus **perlu izin penggunaan aset** dan diganti placeholder.
+
+# Tambahan Tahap 3 (data organisasi dan pemain)
+Dikumpulkan 17 Desember 2026. Sumber yang halamannya dibaca penuh ditandai **penuh**; selebihnya hanya cuplikan pencarian.
+
+| ID | Sumber | Status | Akses | Dipakai untuk |
+|---|---|---|---|---|
+| mplid_stat | [MPL Indonesia – Statistik S18](https://id-mpl.com/s18/en/statistics) | resmi | penuh | statistik pemain dan tim ID S18, daftar pemain yang bermain |
+| dot_id | [Dot Esports – MPL ID S18](https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings) | sekunder | penuh | roster awal musim ID, penempatan S17/S18 |
+| dot_ph | [Dot Esports – MPL PH S18](https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings) | sekunder | penuh | roster awal musim PH, penempatan S17 |
+| esg_ph | [esports.gg – playoff MPL PH S18](https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/) | sekunder | cuplikan | penempatan akhir PH S18 |
+| joytify | [Joytify – pratinjau MPL MY S18](https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/) | sekunder | penuh | roster dan staf MY S18 (situs komersial; kualitas editorial lebih rendah) |
+| wk_msc | [Wikipedia – MSC 2026](https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup) | sekunder | penuh | roster turnamen MSC 2026 (nama asli, manajer, pelatih), penempatan |
+| wk_ph | [Wikipedia – 2026 MPL Philippines season](https://en.wikipedia.org/wiki/2026_MPL_Philippines_season) | sekunder | cuplikan | MVP PH S17/S18 |
+| dunia | [DuniaGames – MPL ID S18 Awards](https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en) | sekunder | cuplikan | penghargaan ID S18 |
+| lq_id, lq_my, lq_kh10, lq_kh11, lq_sg, lq_mena | Liquipedia (lihat URL per record) | sekunder | cuplikan | penghargaan, penempatan, nama organisasi KH/SG |
+| mt363, mt389 | MOONTON (lihat Tahap 2) | resmi | penuh / cuplikan | peserta MY S18, juara MENA S10 |
+
+**Aturan yang dipakai di dataset:** setiap record menyimpan `sources` (nama, URL, status), `collectedAt`, dan `status`. Status record `resmi` hanya bila semua sumbernya resmi. Logo dan foto selalu placeholder berstatus `perlu_izin_aset`; tidak ada gambar yang diunduh.

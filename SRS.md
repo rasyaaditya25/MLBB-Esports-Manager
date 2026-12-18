@@ -13,7 +13,7 @@ Prioritas: **P0** wajib agar game bisa dimainkan · **P1** wajib untuk rilis 1.0
 
 | ID | Kebutuhan | P | T |
 |---|---|---|---|
-| F01 | Registrasi, login, logout | P0 | 5 |
+| F01 | Registrasi, login, logout | P0 | 6 |
 | F02 | Buat, simpan, lanjutkan karier di cloud (maks. 3 slot per akun) | P0 | 7 |
 | F03 | Pilih organisasi MPL yang ada | P0 | 7 |
 | F04 | Buat organisasi sendiri (nama, singkatan, warna, logo dari preset) | P0 | 7 |
@@ -80,8 +80,8 @@ Prioritas: **P0** wajib agar game bisa dimainkan · **P1** wajib untuk rilis 1.0
 ## 7. Risiko
 | Kategori | Risiko | Mitigasi |
 |---|---|---|
-| Teknis | CPU Edge Function 2 detik tidak cukup untuk simulasi dunia | Proses bertahap per batch dengan kursor; uji beban di Tahap 3 |
-| Teknis | Berbagi kode engine antara Vite dan Deno bermasalah | Uji coba (spike) di Tahap 3 sebelum engine ditulis |
+| Teknis | CPU Edge Function 2 detik tidak cukup untuk simulasi dunia | Proses bertahap per batch dengan kursor; uji beban di Tahap 4 |
+| Teknis | Berbagi kode engine antara Vite dan Deno bermasalah | Uji coba (spike) di Tahap 4 sebelum engine ditulis |
 | Teknis | Database 500 MB cepat penuh | Simpan ringkasan + seed, bukan log tiap kejadian; batas slot; ukur di Tahap 7 dan 15 |
 | Teknis | Keseimbangan simulasi buruk | Uji ribuan simulasi otomatis dengan batas statistik |
 | Data | Sumber resmi tidak lengkap atau berubah | Dataset berversi, status verifikasi, placeholder |

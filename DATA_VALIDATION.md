@@ -36,3 +36,43 @@ Pemeriksaan ini menguji **konsistensi**, bukan kebenaran sumber.
 - Panjang seri Swiss M8; hasil Wild Card M8.
 - Format 2027 untuk semua MPL dan MSC.
 - Kebijakan aset atau proyek penggemar MOONTON.
+
+# Tahap 3 — organisasi, pemain, pelatih, roster, statistik
+Diperiksa 17 Desember 2026.
+
+## Pemeriksaan otomatis
+`python3 scripts/validate_players.py` → 4.706 pemeriksaan, 0 gagal, 1 peringatan. Cakupan: kelengkapan sumber/status/tanggal, rujukan antar-file, logo dan foto wajib placeholder, 5 lane starter pada roster lengkap, nama peserta edisi MPL ID/PH/MY sama dengan nama organisasi, KDA dihitung ulang, dan **jumlah kill/death/assist pemain harus sama dengan statistik tim resmi** (9 tim, lolos semua), serta total game pemain = 5 × game tim (4 tim diuji).
+Uji sensitivitas validator: 5 kesalahan sengaja (angka kill, sumber dihapus, logo diisi, rujukan hilang, lane ganda) semuanya terdeteksi.
+
+**Peringatan:** nickname "Joshua" muncul pada dua pemain ID berbeda (RRQ Hoshi EXP; Natus Vincere jungler, ditulis "Joshuaa" di sumber resmi). Keduanya sengaja tidak digabung.
+
+## Jumlah record
+| File | Jumlah |
+|---|---|
+| organizations.json | 44 organisasi (ID 9, PH 8, MY 8, MENA 3, KH 9, SG 7) |
+| players.json | 188 pemain (ID 67, PH 49, MY 48, MENA 12, KH 6, SG 6); 60 punya nama asli |
+| rosters.json | 44 roster: 25 awal musim, 9 statistik resmi ID, 10 roster MSC 2026 |
+| coaches.json | 33 catatan staf (16 head coach, 7 manajer, 5 asisten, 3 analis, 1 staf lain, 1 tim pelatih) |
+| player_statistics.json | 66 statistik pemain, 9 statistik tim, 11 penghargaan |
+
+Status pemain: 179 sekunder, 8 resmi (hanya muncul di statistik resmi), 1 belum terverifikasi (Ryzaa).
+
+## Keterbatasan dan catatan kualitas
+- **Roster adalah snapshot**, bukan riwayat lengkap. Roster ID dan PH berasal dari daftar awal musim; untuk ID, statistik resmi menambah 8 pemain yang bergabung/diaktifkan selama musim. Perubahan tengah musim PH dan MY tidak tercakup.
+- **Nama asli** hanya ada untuk 60 pemain dari tabel roster MSC 2026 (Wikipedia). Ejaan dipertahankan apa adanya dan dapat mengandung salah eja. Tidak diperluas ke pemain lain. Kolom nama asli pemain yang tidak dipublikasikan sumber: `tidak_tersedia`.
+- **Gabungan identitas:** satu-satunya tautan antar-organisasi adalah Ryzaa (Vitality di MSC 2026 → EVOS di ID S18), berdasarkan nickname yang sama, belum terverifikasi. Pemain lain yang pindah organisasi tidak terdeteksi karena riwayat sebelum 2026 tidak dikumpulkan.
+- **Alias ARFY (Dingarai) dan YAZUKEE (Affan)** dari halaman statistik resmi dicocokkan lewat angka kill yang sama (194 dan 187), bukan keterangan eksplisit.
+- **Statistik ID S18** mencakup reguler + playoff (total game tim cocok dengan jumlah seri). Tidak ada statistik pemain untuk PH, MY, MENA, KH, SG.
+- **Roster AC Esports** hanya dua nama (Nets, Martzy) tanpa posisi.
+- Persentase kontribusi (`killParticipationPct`) dan KDA disalin dari sumber; rata-rata kill/death/assist dihitung ulang di `derived`.
+- Status "resmi" pada `players.json` berarti hanya bersumber dari halaman statistik resmi, bukan bahwa seluruh data pemain itu diverifikasi MPL.
+
+## Tidak tersedia / belum ditemukan
+- Nama asli ±128 pemain, usia, kewarganegaraan, tanggal lahir.
+- Staf pelatih sebagian besar tim ID dan PH (hanya ONIC, Vitality/BTR, TLPH, Falcons PH dan tim pelatih NAVI), serta Team Flash dan Invictus Gaming (MY).
+- Roster MENA S10, KH S11, SG S12 untuk seluruh peserta (hanya 4 tim lewat roster MSC 2026); daftar lengkap peserta KH dan SG.
+- Juara KH S11 dan SG S12.
+- Statistik pemain di luar ID S18, statistik karier, riwayat organisasi sebelum 2026.
+- Negara asal, tahun berdiri, warna, dan identitas visual organisasi.
+- Halaman tim resmi tiap liga (`/teams`) belum dibaca; kemungkinan menjadi sumber roster resmi.
+- Logo dan foto: 44 logo dan 188 foto seluruhnya placeholder (`perlu_izin_aset`).

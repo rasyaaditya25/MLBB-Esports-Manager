@@ -1,0 +1,7531 @@
+{
+ "schemaVersion": 1,
+ "collectedAt": "2026-12-17",
+ "statusValues": [
+  "resmi",
+  "sekunder",
+  "belum_terverifikasi",
+  "tidak_tersedia",
+  "perlu_izin_aset"
+ ],
+ "players": [
+  {
+   "id": "pl-btr-shogun",
+   "nickname": "Shogun",
+   "aliases": [
+    "SHOGUN"
+   ],
+   "realName": "Dylont Ananda \"Shogun\" Setya Huraihira",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-btr-nnael",
+   "nickname": "Nnael",
+   "aliases": [
+    "NNAEL"
+   ],
+   "realName": "Manuel \"Nnael\" Simbolon",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-btr-morenooo",
+   "nickname": "Moreno",
+   "aliases": [
+    "MORENOOO"
+   ],
+   "realName": "Marcel Juan \"Moreno\" Moreno Sinulingga",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-btr-emann",
+   "nickname": "EMANN",
+   "aliases": [],
+   "realName": "Eman Llanda \"EMANN\" Sangco",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-btr-finn",
+   "nickname": "Finn",
+   "aliases": [
+    "FINN"
+   ],
+   "realName": "Muhammad Arifin \"Finn\" Hikmatullah",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-btr-miguel",
+   "nickname": "Miguel",
+   "aliases": [
+    "MIGUEL"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "flex",
+   "orgId": "btr",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "btr",
+     "season": "S18",
+     "rosterId": "ro-btr-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-id-lutpi",
+   "nickname": "Lutpiii",
+   "aliases": [
+    "LUTPI",
+    "Lutpi"
+   ],
+   "realName": "Motchi Lutfi \"Lutpi\" Adrianto",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-id-kairi",
+   "nickname": "Kairi",
+   "aliases": [
+    "KAIRI"
+   ],
+   "realName": "Kairi \"Kairi\" Rayosdelsol",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-id-sanz",
+   "nickname": "S A N Z",
+   "aliases": [
+    "SANZ"
+   ],
+   "realName": "Gilang \"S A N Z\"",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-id-kelra",
+   "nickname": "Kelra",
+   "aliases": [
+    "KELRA"
+   ],
+   "realName": "Grant Duane \"Kelra\" Pillas",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-id-kiboy",
+   "nickname": "Kiboy",
+   "aliases": [
+    "KIBOY"
+   ],
+   "realName": "Nicky Fernando \"Kiboy\" Pontonuwu",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-id-ssamuel",
+   "nickname": "SamueL",
+   "aliases": [
+    "SSAMUEL",
+    "Ssamuel"
+   ],
+   "realName": "Sam Salomo \"Ssamuel\" Hosyo",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    },
+    {
+     "orgId": "onic-id",
+     "season": "MSC 2026",
+     "rosterId": "ro-onic-id-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geek-id-marcel",
+   "nickname": "MarceL",
+   "aliases": [
+    "MARCEL"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-geek-id-nazara",
+   "nickname": "Nazara",
+   "aliases": [
+    "NAZARA"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-geek-id-aboyy",
+   "nickname": "A B O Y",
+   "aliases": [
+    "ABOYY"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-geek-id-kennzyyskie",
+   "nickname": "KennzyySkie",
+   "aliases": [
+    "KENNZYYSKIE"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-geek-id-audytzy",
+   "nickname": "AudyTzy",
+   "aliases": [
+    "AUDYTZY"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-geek-id-febriii",
+   "nickname": "Febriii",
+   "aliases": [
+    "FEBRIII"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-aran",
+   "nickname": "Aran",
+   "aliases": [
+    "ARAN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-kevin",
+   "nickname": "Kevin",
+   "aliases": [
+    "KEVIN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-drichel",
+   "nickname": "Drichel",
+   "aliases": [
+    "DRICHEL"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-keven",
+   "nickname": "Keven",
+   "aliases": [
+    "KEVEN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-lyoni",
+   "nickname": "Lyoni",
+   "aliases": [
+    "LYONI"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlid-anaver",
+   "nickname": "Anaver",
+   "aliases": [
+    "ANAVER"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "tlid",
+   "orgHistory": [
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "tlid",
+     "season": "S18",
+     "rosterId": "ro-tlid-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-rendyyy",
+   "nickname": "Rendyy",
+   "aliases": [
+    "RENDYYY"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-alberttt",
+   "nickname": "Alberttt",
+   "aliases": [
+    "ALBERTTT"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-drianw",
+   "nickname": "DrianW",
+   "aliases": [
+    "DRIANW"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-erlan",
+   "nickname": "Erlan",
+   "aliases": [
+    "ERLAN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-muezza",
+   "nickname": "Muezza",
+   "aliases": [
+    "MUEZZA"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-vell",
+   "nickname": "Vell",
+   "aliases": [
+    "VELL"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-id-ryzaa",
+   "nickname": "Ryzaa",
+   "aliases": [],
+   "realName": "Muhd Rafi \"Ryzaa\" Mauriza",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "btr",
+     "season": "MSC 2026",
+     "rosterId": "ro-btr-msc2026",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "belum_terverifikasi",
+   "notes": [
+    "Satu orang dengan catatan BTR (MSC 2026) berdasarkan kesamaan nickname di region yang sama; belum terverifikasi."
+   ],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-dewa-qinn",
+   "nickname": "QINN",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-dewa-kayn",
+   "nickname": "Kayn",
+   "aliases": [
+    "KAYN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-dewa-octa",
+   "nickname": "Octa",
+   "aliases": [
+    "OCTA"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-dewa-maybeee",
+   "nickname": "Maybeee",
+   "aliases": [
+    "MAYBEEE"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-dewa-itoshikesu",
+   "nickname": "Itoshi Kesu",
+   "aliases": [
+    "ITOSHI KESU"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-dewa-rulgood",
+   "nickname": "RuL Good",
+   "aliases": [
+    "RUL GOOD"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "flex",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-nino",
+   "nickname": "Nino",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-affan",
+   "nickname": "Affan",
+   "aliases": [
+    "YAZUKEE"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Alias YAZUKEE dari halaman statistik resmi; dicocokkan lewat total kill, bukan pernyataan eksplisit."
+   ]
+  },
+  {
+   "id": "pl-ae-dalvin",
+   "nickname": "Dalvin",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-dingarai",
+   "nickname": "Dingarai",
+   "aliases": [
+    "ARFY"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Alias ARFY dari halaman statistik resmi; dicocokkan lewat total kill, bukan pernyataan eksplisit."
+   ]
+  },
+  {
+   "id": "pl-ae-alexander",
+   "nickname": "Alexander",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-reyy",
+   "nickname": "Reyy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-halim",
+   "nickname": "Halim",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ae-ivann",
+   "nickname": "Ivann",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "ae",
+   "orgHistory": [
+    {
+     "orgId": "ae",
+     "season": "S18",
+     "rosterId": "ro-ae-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-karss",
+   "nickname": "Karss",
+   "aliases": [
+    "KARSS"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-andoryuuu",
+   "nickname": "Andoryuuu",
+   "aliases": [
+    "ANDORYUUU"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-jiizee",
+   "nickname": "Jiizee",
+   "aliases": [
+    "JIIZEE"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-zeonn",
+   "nickname": "Zeonn",
+   "aliases": [
+    "ZEONN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-aprho",
+   "nickname": "APHRO",
+   "aliases": [
+    "APRHO"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-febbb",
+   "nickname": "Febbb",
+   "aliases": [
+    "FEBBB"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "listed_no_games"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-navi-joshuaa",
+   "nickname": "Joshua",
+   "aliases": [
+    "Joshuaa"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "navi",
+   "orgHistory": [
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "navi",
+     "season": "S18",
+     "rosterId": "ro-navi-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-joshua",
+   "nickname": "Joshua",
+   "aliases": [
+    "JOSHUA"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-demonkite",
+   "nickname": "Demonkite",
+   "aliases": [
+    "DEMONKITE"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-hajirin",
+   "nickname": "Hajirin",
+   "aliases": [
+    "HAJIRIN"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-arthur",
+   "nickname": "Arthur",
+   "aliases": [
+    "ARTHUR"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-said",
+   "nickname": "Said",
+   "aliases": [
+    "SAID"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-clayyy",
+   "nickname": "Clayyy",
+   "aliases": [
+    "CLAYYY"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-habil",
+   "nickname": "Habil",
+   "aliases": [
+    "HABIL"
+   ],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_id",
+     "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tlph-sanford",
+   "nickname": "Sanford",
+   "aliases": [],
+   "realName": "Sanford Marin \"Sanford\" Vinuya",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-tlph-karltzy",
+   "nickname": "KarlTzy",
+   "aliases": [],
+   "realName": "Karl Gabriel \"KarlTzy\" Nepomuceno",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-tlph-sanji",
+   "nickname": "Sanji",
+   "aliases": [],
+   "realName": "Alston \"Sanji\" Pabico",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-tlph-teddy",
+   "nickname": "Teddy",
+   "aliases": [],
+   "realName": "Dave \"Teddy\" Viaña",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-tlph-jaypee",
+   "nickname": "Jaypee",
+   "aliases": [],
+   "realName": "Jaypee \"Jaypee\" dela Cruz",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-tlph-daiki",
+   "nickname": "Daiki",
+   "aliases": [],
+   "realName": "Kim \"Daiki\" Sebanes",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "tlph",
+   "orgHistory": [
+    {
+     "orgId": "tlph",
+     "season": "S18",
+     "rosterId": "ro-tlph-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "tlph",
+     "season": "MSC 2026",
+     "rosterId": "ro-tlph-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-flap",
+   "nickname": "Flap",
+   "aliases": [],
+   "realName": "David \"Flap\" Canon",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-kyle",
+   "nickname": "Kyle",
+   "aliases": [],
+   "realName": "Michael Angelo \"Kyle\" Sayson",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-hadji",
+   "nickname": "Hadji",
+   "aliases": [],
+   "realName": "Salic Alauya \"Hadji\" Imam",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-supermarco",
+   "nickname": "Super Marco",
+   "aliases": [],
+   "realName": "Marco Stephen \"Super Marco\" Requitiano",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-owgwen",
+   "nickname": "Owgwen",
+   "aliases": [],
+   "realName": "Rowgien Stimpson \"Owgwen\" Unigo",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-ph-ferdz",
+   "nickname": "Ferdz",
+   "aliases": [],
+   "realName": "Edferdz \"Ferdz\" Fernandez",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "flcn-ph",
+   "orgHistory": [
+    {
+     "orgId": "flcn-ph",
+     "season": "S18",
+     "rosterId": "ro-flcn-ph-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "flcn-ph",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-ph-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-onic-ph-kirk",
+   "nickname": "Kirk",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-k1ngkong",
+   "nickname": "K1NGKONG",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-superfrince",
+   "nickname": "Super Frince",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-savero",
+   "nickname": "Savero",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-superyoshi",
+   "nickname": "Super Yoshi",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-dann",
+   "nickname": "Dann",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-onic-ph-brusko",
+   "nickname": "Brusko",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "onic-ph",
+   "orgHistory": [
+    {
+     "orgId": "onic-ph",
+     "season": "S18",
+     "rosterId": "ro-onic-ph-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-louis",
+   "nickname": "Louis",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-raizen",
+   "nickname": "Raizen",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-minguin",
+   "nickname": "Minguin",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-cull",
+   "nickname": "Cull",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-perkziva",
+   "nickname": "Perkziva",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-omg-peuder",
+   "nickname": "Peuder",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "flex",
+   "orgId": "omg",
+   "orgHistory": [
+    {
+     "orgId": "omg",
+     "season": "S18",
+     "rosterId": "ro-omg-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-nathzz",
+   "nickname": "Nathzz",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-koyl",
+   "nickname": "Koyl",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-yue",
+   "nickname": "Yue",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-domeng",
+   "nickname": "Domeng",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-light",
+   "nickname": "Light",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rora-ph-yecs",
+   "nickname": "Yecs",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "flex",
+   "orgId": "rora-ph",
+   "orgHistory": [
+    {
+     "orgId": "rora-ph",
+     "season": "S18",
+     "rosterId": "ro-rora-ph-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-lansu",
+   "nickname": "Lansu",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-sensu1",
+   "nickname": "Sensu1",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-sionnn",
+   "nickname": "Sionnn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-bennyqt",
+   "nickname": "Bennyqt",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-tracy",
+   "nickname": "Tracy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-twph-kurtt",
+   "nickname": "Kurtt",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "twph",
+   "orgHistory": [
+    {
+     "orgId": "twph",
+     "season": "S18",
+     "rosterId": "ro-twph-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-jmpinkman",
+   "nickname": "JMPINKMAN",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-jamespangks",
+   "nickname": "Jamespangks",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-lancecy",
+   "nickname": "LanceCy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-shizou",
+   "nickname": "Shizou",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-escalera",
+   "nickname": "Escalera",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-apbr-allen",
+   "nickname": "Allen",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "apbr",
+   "orgHistory": [
+    {
+     "orgId": "apbr",
+     "season": "S18",
+     "rosterId": "ro-apbr-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-ryota",
+   "nickname": "Ryota",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-zaida",
+   "nickname": "Zaida",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-vin",
+   "nickname": "Vin",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-jowm",
+   "nickname": "Jowm",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-zehn",
+   "nickname": "Zehn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-tnc-yeyeniya",
+   "nickname": "Yeyeniya",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "flex",
+   "orgId": "tnc",
+   "orgHistory": [
+    {
+     "orgId": "tnc",
+     "season": "S18",
+     "rosterId": "ro-tnc-awal",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dot_ph",
+     "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+     "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-srg-kramm",
+   "nickname": "Kramm",
+   "aliases": [],
+   "realName": "Mark Rusiana \"Kramm\" Genzon",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-srg-sekys",
+   "nickname": "Sekys",
+   "aliases": [],
+   "realName": "Muhammad Haqqullah \"Sekys\" Zaman",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-srg-stormie",
+   "nickname": "Stormie",
+   "aliases": [],
+   "realName": "Hazziq Danish \"Stormie\" Bin Mohamad Rizwan",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-srg-innocent",
+   "nickname": "Innocent",
+   "aliases": [],
+   "realName": "John Vincent \"Innocent\" Banal",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-srg-yums",
+   "nickname": "Yums",
+   "aliases": [],
+   "realName": "Muhammad Qayyum \"Yums\" Suhairi",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-srg-unii",
+   "nickname": "Unii",
+   "aliases": [],
+   "realName": "Muhammad Danish \"Unii\" Fitri Bin Razman",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "srg",
+   "orgHistory": [
+    {
+     "orgId": "srg",
+     "season": "S18",
+     "rosterId": "ro-srg-awal",
+     "rosterStatus": "sub"
+    },
+    {
+     "orgId": "srg",
+     "season": "MSC 2026",
+     "rosterId": "ro-srg-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-zeno",
+   "nickname": "Zeno",
+   "aliases": [],
+   "realName": "Muhammad Harith \"Zeno\" Bin Jefry",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "rotation"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-sepat",
+   "nickname": "Sepat",
+   "aliases": [],
+   "realName": "Muhammad \"Sepat\" Irfan bin Aujang",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "rotation"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-sizkaa",
+   "nickname": "Sizkaa",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "loan"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-vms-error404",
+   "nickname": "Error 404",
+   "aliases": [],
+   "realName": "Danish Tahqif \"Error 404\" Bin Abdullah",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "rotation"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-eyymal",
+   "nickname": "EyyMal",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-vms-clawkun",
+   "nickname": "Claw Kun",
+   "aliases": [
+    "Clawkun"
+   ],
+   "realName": "Adriansyah \"Clawkun\" Baihaqi Lesmana",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-natco",
+   "nickname": "Natco",
+   "aliases": [],
+   "realName": "Nicodemus \"Natco\" Dustin Koesnadi",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-vms-zqeef",
+   "nickname": "Zqeef",
+   "aliases": [],
+   "realName": "Muhammad Aqif \"Zqeef\" Haiqal Bin Azman",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "vms",
+   "orgHistory": [
+    {
+     "orgId": "vms",
+     "season": "S18",
+     "rosterId": "ro-vms-awal",
+     "rosterStatus": "starter"
+    },
+    {
+     "orgId": "vms",
+     "season": "MSC 2026",
+     "rosterId": "ro-vms-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    },
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-rrq-tora-lehtzy",
+   "nickname": "LehTzy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-superkenn",
+   "nickname": "Super Kenn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-yehezkiel",
+   "nickname": "Yehezkiel",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-aj",
+   "nickname": "AJ",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-izzshiki",
+   "nickname": "Izzshiki",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-loleal",
+   "nickname": "Loleal",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "loan"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rrq-tora-addboy",
+   "nickname": "Addboy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "rrq-tora",
+   "orgHistory": [
+    {
+     "orgId": "rrq-tora",
+     "season": "S18",
+     "rosterId": "ro-rrq-tora-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-jeymz",
+   "nickname": "Jeymz",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-chibii",
+   "nickname": "Chibii",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-zieyy",
+   "nickname": "Zieyy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-cikugais",
+   "nickname": "CikuGais",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-amzziq",
+   "nickname": "Amzziq",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-btrm-grboy",
+   "nickname": "GRboy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "btrm",
+   "orgHistory": [
+    {
+     "orgId": "btrm",
+     "season": "S18",
+     "rosterId": "ro-btrm-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-3mar",
+   "nickname": "3Mar",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-garyy",
+   "nickname": "Garyy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-uk1r",
+   "nickname": "UK1R",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-vanix",
+   "nickname": "Vanix",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-xorn",
+   "nickname": "Xorn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-flash-my-osker",
+   "nickname": "Osker",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "flash-my",
+   "orgHistory": [
+    {
+     "orgId": "flash-my",
+     "season": "S18",
+     "rosterId": "ro-flash-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-ye3",
+   "nickname": "Ye3",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-rezza",
+   "nickname": "Rezza",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-lunnn",
+   "nickname": "Lunnn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-treacky",
+   "nickname": "Treacky",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "loan"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-rokji",
+   "nickname": "Rokji",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-rough",
+   "nickname": "Rough",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ig-my-atannn",
+   "nickname": "Atannn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "ig-my",
+   "orgHistory": [
+    {
+     "orgId": "ig-my",
+     "season": "S18",
+     "rosterId": "ro-ig-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-smooth",
+   "nickname": "Smooth",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-jwen",
+   "nickname": "JWen",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "exp",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "rotation"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-dolynn",
+   "nickname": "Dolynn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-kyym",
+   "nickname": "Kyym",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-cliveee",
+   "nickname": "Cliveee",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "gold",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-rey-novaxcobar",
+   "nickname": "NovaXcobar",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "rey",
+   "orgHistory": [
+    {
+     "orgId": "rey",
+     "season": "S18",
+     "rosterId": "ro-rey-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ac-my-nets",
+   "nickname": "Nets",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": null,
+   "orgId": "ac-my",
+   "orgHistory": [
+    {
+     "orgId": "ac-my",
+     "season": "S18",
+     "rosterId": "ro-ac-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-ac-my-martzy",
+   "nickname": "Martzy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": null,
+   "orgId": "ac-my",
+   "orgHistory": [
+    {
+     "orgId": "ac-my",
+     "season": "S18",
+     "rosterId": "ro-ac-my-awal",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "pl-evos-egatzy",
+   "nickname": "EgaTzy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "evos",
+   "orgHistory": [
+    {
+     "orgId": "evos",
+     "season": "S18",
+     "rosterId": "ro-evos-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-rrq-excellent99",
+   "nickname": "Excellent99",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-rrq-faviannn",
+   "nickname": "Faviannn",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "rrq",
+   "orgHistory": [
+    {
+     "orgId": "rrq",
+     "season": "S18",
+     "rosterId": "ro-rrq-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-onic-id-killuaa",
+   "nickname": "Killuaa",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "mid",
+   "orgId": "onic-id",
+   "orgHistory": [
+    {
+     "orgId": "onic-id",
+     "season": "S18",
+     "rosterId": "ro-onic-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-geek-id-frenzyy",
+   "nickname": "Frenzyy",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-geek-id-maykidss",
+   "nickname": "MAYKIDSS",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "geek-id",
+   "orgHistory": [
+    {
+     "orgId": "geek-id",
+     "season": "S18",
+     "rosterId": "ro-geek-id-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-dewa-hazle",
+   "nickname": "Hazle",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "jungle",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-dewa-shanee",
+   "nickname": "SHANEE",
+   "aliases": [],
+   "realName": null,
+   "realNameStatus": "tidak_tersedia",
+   "primaryRole": "roam",
+   "orgId": "dewa",
+   "orgHistory": [
+    {
+     "orgId": "dewa",
+     "season": "S18",
+     "rosterId": "ro-dewa-statistik",
+     "rosterStatus": "played"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "mplid_stat",
+     "name": "MPL Indonesia (resmi) – Statistik S18",
+     "url": "https://id-mpl.com/s18/en/statistics",
+     "status": "resmi"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "resmi",
+   "notes": [
+    "Tidak ada dalam daftar roster awal musim (Dot Esports); muncul di statistik resmi: bergabung/diaktifkan selama musim."
+   ]
+  },
+  {
+   "id": "pl-pro-kh-sryimfelix",
+   "nickname": "SryimFelix",
+   "aliases": [],
+   "realName": "Leng \"SryimFelix\" Kimhak",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-pro-kh-koyly",
+   "nickname": "Koyly",
+   "aliases": [],
+   "realName": "Kyle Shawn \"Koyly\" Reyes",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-pro-kh-saa",
+   "nickname": "Saa",
+   "aliases": [],
+   "realName": "Seng \"Saa\" Rosa",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-pro-kh-kouzen",
+   "nickname": "Kouzen",
+   "aliases": [],
+   "realName": "Salvick Guiyah \"Kouzen\" Tolarba",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-pro-kh-ppppp",
+   "nickname": "PPPPP",
+   "aliases": [],
+   "realName": "Mey \"PPPPP\" Sambatpanha",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-pro-kh-imbadeejay",
+   "nickname": "ImbaDeejay",
+   "aliases": [],
+   "realName": "Douglas \"ImbaDeejay\" Astibe II",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "pro-kh",
+   "orgHistory": [
+    {
+     "orgId": "pro-kh",
+     "season": "MSC 2026",
+     "rosterId": "ro-pro-kh-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-diablo",
+   "nickname": "Diablo",
+   "aliases": [],
+   "realName": "Yeo Wee \"Diablo\" Lun",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-kelvin",
+   "nickname": "Kelvin",
+   "aliases": [],
+   "realName": "Kelvin \"Kelvin\" Chen",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-roy",
+   "nickname": "Roy",
+   "aliases": [],
+   "realName": "Royven \"Roy\" Tan",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-cs",
+   "nickname": "CS",
+   "aliases": [],
+   "realName": "Chester Yong \"CS\" Seng You",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-jay",
+   "nickname": "Jay",
+   "aliases": [],
+   "realName": "Jay Chung \"Jay\" Jun Wen",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-ignite-sg-drinn",
+   "nickname": "Drinn",
+   "aliases": [],
+   "realName": "Drinn",
+   "realNameStatus": "sekunder",
+   "primaryRole": "flex",
+   "orgId": "ignite-sg",
+   "orgHistory": [
+    {
+     "orgId": "ignite-sg",
+     "season": "MSC 2026",
+     "rosterId": "ro-ignite-sg-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-aizn",
+   "nickname": "Aizn",
+   "aliases": [],
+   "realName": "Enkhbat \"Aizn\" Munkhharaa",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-xeno",
+   "nickname": "Xeno",
+   "aliases": [],
+   "realName": "Anand \"Xeno\" Baatarkhuu",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-quanok",
+   "nickname": "Quanok",
+   "aliases": [],
+   "realName": "Omar Sami \"Quanok\" Ali",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-yaga",
+   "nickname": "Yaga",
+   "aliases": [],
+   "realName": "Yazan \"Yaga\" Alsawaris",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-shen",
+   "nickname": "Shen",
+   "aliases": [],
+   "realName": "Mohamed \"Shen\" Elshanawany",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-geekay-mena-gamba",
+   "nickname": "Gamba",
+   "aliases": [],
+   "realName": "Gamba",
+   "realNameStatus": "sekunder",
+   "primaryRole": "flex",
+   "orgId": "geekay-mena",
+   "orgHistory": [
+    {
+     "orgId": "geekay-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-geekay-mena-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-sanji",
+   "nickname": "Sanji",
+   "aliases": [],
+   "realName": "Ayman Othman \"Sanji\" Bin Muidh Alqarni",
+   "realNameStatus": "sekunder",
+   "primaryRole": "exp",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-boyet",
+   "nickname": "Boyet",
+   "aliases": [],
+   "realName": "Bien \"Boyet\" Chumecera",
+   "realNameStatus": "sekunder",
+   "primaryRole": "jungle",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-cuffin",
+   "nickname": "Cuffin",
+   "aliases": [],
+   "realName": "Muath Saad \"Cuffin\" S Alkoraini",
+   "realNameStatus": "sekunder",
+   "primaryRole": "mid",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-saano",
+   "nickname": "Saano",
+   "aliases": [],
+   "realName": "Sulaiman Musallam \"Saano\" S Alrashdi",
+   "realNameStatus": "sekunder",
+   "primaryRole": "gold",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-trolll",
+   "nickname": "Trolll",
+   "aliases": [],
+   "realName": "Moayed Ayman \"Trolll\" M Kharaba",
+   "realNameStatus": "sekunder",
+   "primaryRole": "roam",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "starter"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  },
+  {
+   "id": "pl-flcn-mena-tarzan",
+   "nickname": "Tarzan",
+   "aliases": [],
+   "realName": "Mohammed Ayman \"Tarzan\" M Kharabah",
+   "realNameStatus": "sekunder",
+   "primaryRole": "flex",
+   "orgId": "flcn-mena",
+   "orgHistory": [
+    {
+     "orgId": "flcn-mena",
+     "season": "MSC 2026",
+     "rosterId": "ro-flcn-mena-msc2026",
+     "rosterStatus": "sub"
+    }
+   ],
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [],
+   "realNameCatatan": "Ejaan sebagaimana tertulis di tabel roster Wikipedia (turunan pengumuman roster turnamen); tidak dikoreksi."
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+ "schemaVersion": 1,
+ "collectedAt": "2026-12-17",
+ "statusValues": [
+  "resmi",
+  "sekunder",
+  "belum_terverifikasi",
+  "tidak_tersedia",
+  "perlu_izin_aset"
+ ],
+ "coaches": [
+  {
+   "id": "co-btr-msc2026-head_coach",
+   "name": "Theodorus \"Theonael\" Valendra Natanael",
+   "role": "head_coach",
+   "orgId": "btr",
+   "season": "MSC 2026",
+   "rosterId": "ro-btr-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-onic-id-msc2026-manager",
+   "name": "Calvin \"CW\" Winata",
+   "role": "manager",
+   "orgId": "onic-id",
+   "season": "MSC 2026",
+   "rosterId": "ro-onic-id-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-onic-id-msc2026-head_coach",
+   "name": "Paul Denver \"Coach Yeb\" Miranda",
+   "role": "head_coach",
+   "orgId": "onic-id",
+   "season": "MSC 2026",
+   "rosterId": "ro-onic-id-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-tlph-msc2026-manager",
+   "name": "Mitch \"Mitch\" Liwanag",
+   "role": "manager",
+   "orgId": "tlph",
+   "season": "MSC 2026",
+   "rosterId": "ro-tlph-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-tlph-msc2026-head_coach",
+   "name": "Ong \"Coach Aeon\" Wei Sheng",
+   "role": "head_coach",
+   "orgId": "tlph",
+   "season": "MSC 2026",
+   "rosterId": "ro-tlph-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-ph-msc2026-manager",
+   "name": "Aila Denise \"Adi\" Padilla",
+   "role": "manager",
+   "orgId": "flcn-ph",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-ph-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-ph-msc2026-head_coach",
+   "name": "Mohammad \"Moody\" Samal",
+   "role": "head_coach",
+   "orgId": "flcn-ph",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-ph-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-msc2026-manager",
+   "name": "Pook Kok \"OzoraVeki\" Sing",
+   "role": "manager",
+   "orgId": "srg",
+   "season": "MSC 2026",
+   "rosterId": "ro-srg-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-msc2026-head_coach",
+   "name": "Michael Angelo \"Coach Arcadia\" Bocabo",
+   "role": "head_coach",
+   "orgId": "srg",
+   "season": "MSC 2026",
+   "rosterId": "ro-srg-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-vms-msc2026-head_coach",
+   "name": "Afrindo \"G\" Valentino",
+   "role": "head_coach",
+   "orgId": "vms",
+   "season": "MSC 2026",
+   "rosterId": "ro-vms-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-pro-kh-msc2026-manager",
+   "name": "SamZ",
+   "role": "manager",
+   "orgId": "pro-kh",
+   "season": "MSC 2026",
+   "rosterId": "ro-pro-kh-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-pro-kh-msc2026-head_coach",
+   "name": "Chhim \"CatGod\" Vitou",
+   "role": "head_coach",
+   "orgId": "pro-kh",
+   "season": "MSC 2026",
+   "rosterId": "ro-pro-kh-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-ignite-sg-msc2026-head_coach",
+   "name": "Ronnel Jayson \"Ransei\" Calinawan",
+   "role": "head_coach",
+   "orgId": "ignite-sg",
+   "season": "MSC 2026",
+   "rosterId": "ro-ignite-sg-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-geekay-mena-msc2026-manager",
+   "name": "Ihab \"MarashallNemesis\" Tarrafati",
+   "role": "manager",
+   "orgId": "geekay-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-geekay-mena-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-geekay-mena-msc2026-head_coach",
+   "name": "Mohamed Saeed \"Ghostarica\" Attia",
+   "role": "head_coach",
+   "orgId": "geekay-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-geekay-mena-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-mena-msc2026-manager",
+   "name": "Amr Wafed \"Kakashi\" Yassein Hafez Elsayed",
+   "role": "manager",
+   "orgId": "flcn-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-mena-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-mena-msc2026-head_coach",
+   "name": "Paolo \"Paoweeburn\" Lobaton",
+   "role": "head_coach",
+   "orgId": "flcn-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-mena-msc2026",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "wk_msc",
+     "name": "Wikipedia – MSC 2026 (roster turnamen)",
+     "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-s18-arcadia",
+   "name": "Arcadia",
+   "role": "head_coach",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-srg-s18-ozoraveki",
+   "name": "OzoraVeki",
+   "role": "assistant_coach",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-srg-s18-winter",
+   "name": "Winter",
+   "role": "analyst",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-vms-s18-valdo",
+   "name": "Valdo",
+   "role": "head_coach",
+   "orgId": "vms",
+   "season": "MPL MY S18",
+   "rosterId": "ro-vms-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-vms-s18-p4kbet",
+   "name": "P4kbet",
+   "role": "staf_lain",
+   "orgId": "vms",
+   "season": "MPL MY S18",
+   "rosterId": "ro-vms-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-rrq-tora-s18-sasa",
+   "name": "Sasa",
+   "role": "head_coach",
+   "orgId": "rrq-tora",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rrq-tora-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-rrq-tora-s18-haru",
+   "name": "Haru",
+   "role": "assistant_coach",
+   "orgId": "rrq-tora",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rrq-tora-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-kenji",
+   "name": "Kenji",
+   "role": "head_coach",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-cody-banks",
+   "name": "Cody Banks",
+   "role": "assistant_coach",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-somnus",
+   "name": "Somnus",
+   "role": "analyst",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-rey-s18-saintdelucaz",
+   "name": "SaintDeLucaz",
+   "role": "head_coach",
+   "orgId": "rey",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rey-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-rey-s18-xinhan",
+   "name": "XinHan",
+   "role": "assistant_coach",
+   "orgId": "rey",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rey-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-sorapayung",
+   "name": "SoraPayung",
+   "role": "head_coach",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-pauuu",
+   "name": "Pauuu",
+   "role": "assistant_coach",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-wasabi",
+   "name": "Wasabi",
+   "role": "analyst",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "joytify",
+     "name": "Joytify – pratinjau MPL MY S18 (roster)",
+     "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": []
+  },
+  {
+   "id": "co-navi-s18-coaching-team",
+   "name": "Ynot, JackLee, Han",
+   "role": "coaching_team",
+   "orgId": "navi",
+   "season": "MPL ID S18",
+   "rosterId": null,
+   "history": null,
+   "photo": {
+    "url": null,
+    "status": "perlu_izin_aset",
+    "placeholder": "default-player"
+   },
+   "sources": [
+    {
+     "id": "dunia",
+     "name": "DuniaGames – pemenang MPL ID S18 Awards",
+     "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+     "status": "sekunder"
+    }
+   ],
+   "collectedAt": "2026-12-17",
+   "status": "sekunder",
+   "notes": [
+    "Penghargaan \"Coaching Team of the Season\" S18; pembagian peran tidak dirinci"
+   ]
+  }
+ ]
+}
