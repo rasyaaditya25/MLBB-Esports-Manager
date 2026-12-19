@@ -1,0 +1,13 @@
+# Konfigurasi Supabase CLI (lokal). Belum dijalankan terhadap stack Supabase asli: lihat DATABASE_SCHEMA.md bagian "Pengujian".
+project_id = "mlbb-esports-manager"
+
+[api]
+enabled = true
+# ref = data faktual (baca-saja), game = data simulasi per karier, public = profiles
+schemas = ["public", "ref", "game"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]

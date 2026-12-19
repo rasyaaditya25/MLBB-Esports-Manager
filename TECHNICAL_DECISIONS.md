@@ -17,6 +17,19 @@ Versi dan batas layanan dicek 17 Desember 2026. Cek ulang sebelum instalasi dan 
 | D11 | Pipeline data Python → CSV/JSON → validasi → SQL | Bisa diaudit dan diulang |
 | D12 | Hosting Vercel Hobby | Gratis untuk penggunaan pribadi non-komersial |
 
+## Keputusan database (Tahap 5)
+| ID | Keputusan | Alasan |
+|---|---|---|
+| D13 | Dua skema: `ref` (fakta, baca-saja) dan `game` (simulasi/state per karier) | pemisahan fakta/simulasi dapat ditegakkan lewat grant dan diuji otomatis |
+| D14 | PK `text` slug di `ref`, `uuid` di `game` | impor idempoten dan lineage stabil; ID karier tidak dapat ditebak |
+| D15 | FK komposit `(career_id, id)` untuk seluruh relasi dalam karier | mustahil merujuk data karier lain, terlepas dari bug aplikasi |
+| D16 | Roster/kontrak temporal dengan EXCLUDE (gist) | histori tersimpan dan tumpang tindih dicegah database |
+| D17 | Ledger append-only, saldo dihitung dari ledger | jejak audit dan konsistensi uang |
+| D18 | Perintah idempoten + `revision` + kunci baris, fungsi `SECURITY DEFINER` hanya untuk `service_role`; kode error `MG0xx` | transaksi aman terhadap ulang dan konflik (memperinci D05) |
+| D19 | Karier menyalin fakta dan format saat dibuat; data `ref` diperbaiki di tempat dengan `change_log` (bukan versi per baris) | karier berjalan tidak berubah oleh koreksi data; skema lebih sederhana |
+| D20 | Klien hanya `SELECT`; tidak ada policy tulis | seluruh logika dan validasi di server |
+| D21 | Karier di-soft-delete; purge lewat fungsi yang membuka flag transaksi | riwayat terjaga, penghapusan data pengguna tetap mungkin |
+
 ## Batas paket gratis
 | Layanan | Batas | Sumber |
 |---|---|---|
@@ -44,7 +57,7 @@ Model pertandingan (rancangan awal): kekuatan tim = atribut pemain × kecocokan 
 
 **AI:** berbasis aturan dan skor utilitas, punya kepribadian (hemat, agresif, pembina muda) dan anggaran sama ketat dengan pemain. Tanpa API AI.
 
-## Rancangan database (konseptual; skema final Tahap 6)
+## Rancangan database (konseptual; skema final: DATABASE_SCHEMA.md (Tahap 5))
 | Kelompok | Entitas |
 |---|---|
 | Akun | profiles |
@@ -71,7 +84,7 @@ mlbb-esports-manager/
 ├─ data/  (raw/, processed/, schemas/)
 ├─ scripts/          # Python
 ├─ e2e/
-├─ docs/             # dokumentasi (dipindah ke sini di Tahap 5)
+├─ docs/             # dokumentasi (dipindah ke sini di Tahap 6)
 └─ .github/workflows/
 ```
 

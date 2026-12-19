@@ -32,3 +32,13 @@
 - Uji mutasi pada validator: 12/12 terdeteksi.
 - ROADMAP disesuaikan: Tahap 4 = validasi; fondasi → 5; database + impor + autentikasi + deploy awal → 6; Tahap 7–18 tetap.
 - Keterbatasan: keterjangkauan URL tidak diuji otomatis; 16 dari 24 sumber hanya dibaca lewat cuplikan pencarian; tidak ada pengumpulan data baru selain staf dan transfer.
+
+## 19 Desember 2026 — Tahap 5 (desain database Supabase)
+- Merancang skema `ref` (fakta) dan `game` (simulasi) + `public.profiles`; 7 migration; 56 tabel, RLS pada semuanya.
+- `scripts/db/generate_seed.py`: seed dari dataset ternormalisasi (1.822 baris; 18 record `hold` dikecualikan, dicatat di manifest).
+- Suite uji SQL (`supabase/tests`, `scripts/db/run_db_tests.py`): PostgreSQL 16 sementara dengan stub `auth`; 202 PASS. Termasuk atomisitas (kegagalan disuntikkan di langkah terakhir), idempotensi, isolasi karier, hak klien hanya-baca, audit katalog.
+- `scripts/db/mutation_check.py`: 18 kerusakan sengaja pada migration, semua terdeteksi. Satu mutasi awal tidak valid (regex salah) dan diperbaiki.
+- ERD dan referensi skema dibuat dari katalog database (`generate_docs.py`); sintaks Mermaid diverifikasi dengan parser Mermaid.
+- Temuan selama pengerjaan: 53 FK tanpa indeks → ditambahkan 15 indeks berawalan `career_id` dan audit "setiap tabel karier punya indeks career_id"; pola id staf mengandung underscore (regex dilonggarkan).
+- ROADMAP: Tahap 5 = desain database; Tahap 6 = fondasi + autentikasi + deploy awal; Tahap 7–18 tetap.
+- Keterbatasan: belum diuji di Supabase asli; config.toml belum diverifikasi CLI; konkurensi multi-sesi belum diuji.

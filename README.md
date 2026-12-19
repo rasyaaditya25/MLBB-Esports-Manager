@@ -2,7 +2,7 @@
 
 Game web simulasi manajemen organisasi esports Mobile Legends: Bang Bang (MPL, MSC, M Series). Proyek penggemar, tidak resmi, tidak berafiliasi dengan MOONTON.
 
-**Status:** perencanaan, riset, dan pengumpulan data (Tahap 4 dari 18). Belum ada kode aplikasi. Lihat `PROJECT_STATUS.md`.
+**Status:** perencanaan, riset, dan pengumpulan data (Tahap 5 dari 18). Belum ada kode aplikasi. Lihat `PROJECT_STATUS.md`.
 
 | Dokumen | Isi |
 |---|---|
@@ -14,8 +14,10 @@ Game web simulasi manajemen organisasi esports Mobile Legends: Bang Bang (MPL, M
 | `data/competitions/` | Format dan edisi kompetisi (JSON) |
 | `data/*.json` | Data mentah: organisasi, pemain, pelatih, roster, statistik |
 | `data/normalized/` | Data ternormalisasi, laporan kualitas, kesiapan impor |
+| `DATABASE_SCHEMA.md`, `ERD.md`, `docs/DATABASE_REFERENCE.md` | Desain database Supabase, ERD, referensi skema |
+| `supabase/` | Migration SQL, seed, uji SQL |
 | `DATA_QUALITY_REPORT.md`, `DATA_FIXES_NEEDED.md` | Laporan kualitas dan daftar perbaikan (dibuat otomatis) |
 
-Seluruh validasi: `python3 scripts/run_validation.py`
+Validasi data: `python3 scripts/run_validation.py` · Uji database: `python3 scripts/db/run_db_tests.py` (perlu PostgreSQL)
 
 Semua nama dan merek MLBB milik pemiliknya masing-masing.

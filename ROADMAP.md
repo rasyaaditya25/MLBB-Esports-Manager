@@ -1,5 +1,5 @@
 # Roadmap Tahap 1–18
-Satu tahap selesai dan diuji sebelum lanjut. Tahap besar boleh dipecah (mis. 12a, 12b). Judul Tahap 2, 3, dan 4 ditetapkan pengguna; tahap 5–18 adalah usulan (disesuaikan setelah Tahap 4).
+Satu tahap selesai dan diuji sebelum lanjut. Tahap besar boleh dipecah (mis. 12a, 12b). Judul Tahap 2–5 ditetapkan pengguna; tahap 6–18 adalah usulan (disesuaikan setelah Tahap 5).
 
 | T | Judul | Hasil utama | Selesai bila |
 |---|---|---|---|
@@ -7,8 +7,8 @@ Satu tahap selesai dan diuji sebelum lanjut. Tahap besar boleh dipecah (mis. 12a
 | 2 | Riset kompetisi MLBB | Daftar region MPL, format, MSC, M Series, jalur dan slot; DATA_SOURCES.md, DATA_VALIDATION.md | Setiap klaim punya sumber dan status |
 | 3 | Pengumpulan data organisasi dan pemain | organizations, players, coaches, rosters, player_statistics (JSON), validator | Validator lulus; data kosong ditandai |
 | 4 | Validasi dan normalisasi data | Dataset ternormalisasi, validator 12 kelompok, laporan kualitas, daftar perbaikan, penanda kesiapan impor | Validator lulus tanpa error; data belum layak impor ditandai |
-| 5 | Fondasi proyek | Monorepo, tooling, CI, spike engine di Edge Function | Build, lint, test lulus; spike terbukti |
-| 6 | Database, impor data, autentikasi, deploy awal | Migrasi, RLS, impor dataset ternormalisasi, data hero, login, URL publik, DATABASE_SCHEMA.md, DEPLOYMENT_GUIDE.md | Test isolasi antar akun lulus; impor lolos validasi; login berjalan di URL publik |
+| 5 | Desain database Supabase | ERD, migration SQL, seed tervalidasi, RLS, DATABASE_SCHEMA.md, suite uji database | Migration, seed, RLS lulus uji pada PostgreSQL; uji mutasi mendeteksi kerusakan |
+| 6 | Fondasi proyek, autentikasi, dan deploy awal | Monorepo, tooling, CI, spike engine di Edge Function, penerapan migration + seed ke proyek Supabase, login, URL publik, data hero, DEPLOYMENT_GUIDE.md | Build/lint/test lulus; uji isolasi lewat JWT sungguhan; login berjalan di URL publik |
 | 7 | Career Mode | Karier baru, dua jalur, simpan/lanjut | Lanjut dari perangkat lain berhasil |
 | 8 | Dashboard, roster, staf | UI organisasi, halaman sumber | Perubahan lineup tersimpan dan tervalidasi |
 | 9 | Kontrak dan keuangan | Gaji, ledger, sponsor | Saldo konsisten dengan ledger |
