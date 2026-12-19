@@ -80,8 +80,8 @@ Prioritas: **P0** wajib agar game bisa dimainkan · **P1** wajib untuk rilis 1.0
 ## 7. Risiko
 | Kategori | Risiko | Mitigasi |
 |---|---|---|
-| Teknis | CPU Edge Function 2 detik tidak cukup untuk simulasi dunia | Proses bertahap per batch dengan kursor; uji beban di Tahap 4 |
-| Teknis | Berbagi kode engine antara Vite dan Deno bermasalah | Uji coba (spike) di Tahap 4 sebelum engine ditulis |
+| Teknis | CPU Edge Function 2 detik tidak cukup untuk simulasi dunia | Proses bertahap per batch dengan kursor; uji beban di Tahap 5 |
+| Teknis | Berbagi kode engine antara Vite dan Deno bermasalah | Uji coba (spike) di Tahap 5 sebelum engine ditulis |
 | Teknis | Database 500 MB cepat penuh | Simpan ringkasan + seed, bukan log tiap kejadian; batas slot; ukur di Tahap 7 dan 15 |
 | Teknis | Keseimbangan simulasi buruk | Uji ribuan simulasi otomatis dengan batas statistik |
 | Data | Sumber resmi tidak lengkap atau berubah | Dataset berversi, status verifikasi, placeholder |

@@ -23,3 +23,12 @@
 - ROADMAP disesuaikan: Tahap 3 = data (selesai); fondasi → 4; database dan impor data → 5; auth dan deploy → 6; Tahap 7–18 tidak berubah.
 - Kendala: Liquipedia tidak bisa diambil penuh; halaman tim resmi MPL tidak dibaca; kebijakan aset MOONTON tidak ditemukan.
 - Aturan kerja baru dari pengguna: setiap tahap langsung di-commit dan di-push ke `main`; tanpa ZIP. Hasil Tahap 3 dikirim lewat satu commit (termasuk penghapusan file `.probe` sisa uji akses tulis).
+
+## 17 Desember 2026 — Tahap 4 (validasi dan normalisasi data)
+- Menutup celah Tahap 3: membaca dua halaman roster Dot Esports (staf 17 tim, pernyataan transfer) → `data/supplements/`.
+- `scripts/normalize_data.py`: data mentah → `data/normalized/` (kosakata status baru, registri sumber, pemisahan fakta/turunan/simulasi, kesiapan impor).
+- `scripts/validate_quality.py`: 12 kelompok pemeriksaan, 26.640 pemeriksaan, 0 error. `scripts/quality_reports.py` membuat laporan; `scripts/run_validation.py` menjalankan semua.
+- Temuan penting: (1) penggabungan Ryzaa di Tahap 3 tidak berdasar sumber, dibatalkan; (2) label lane statistik resmi EVOS/ONIC tidak cocok dengan jumlah game tim; (3) roster "awal musim" ID bertanggal setelah musim mulai; (4) 59 record hanya bersumber situs berkeandalan rendah.
+- Uji mutasi pada validator: 12/12 terdeteksi.
+- ROADMAP disesuaikan: Tahap 4 = validasi; fondasi → 5; database + impor + autentikasi + deploy awal → 6; Tahap 7–18 tetap.
+- Keterbatasan: keterjangkauan URL tidak diuji otomatis; 16 dari 24 sumber hanya dibaca lewat cuplikan pencarian; tidak ada pengumpulan data baru selain staf dan transfer.

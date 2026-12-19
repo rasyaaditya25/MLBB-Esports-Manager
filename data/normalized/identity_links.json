@@ -1,0 +1,121 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "data/*.json + data/supplements/*.json",
+ "collectedAt": "2026-12-17",
+ "statusLabels": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "links": [
+  {
+   "player": "Demonkite",
+   "toOrg": "rrq",
+   "fromOrg": "rora-ph",
+   "basis": "explicit",
+   "status": "verified_secondary",
+   "text": "RRQ Hoshi menandatangani Demonkite, juara dunia M7 (Aurora Gaming PH menyatakan jungler Demonkite pindah ke RRQ)",
+   "sources": [
+    "dot_id_rost",
+    "dot_ph_rost"
+   ]
+  },
+  {
+   "player": "Escalera",
+   "toOrg": "apbr",
+   "fromOrg": "twph",
+   "basis": "explicit",
+   "status": "verified_secondary",
+   "text": "Escalera bergabung ke AP.Bren dari Twisted Minds",
+   "sources": [
+    "dot_ph_rost"
+   ]
+  },
+  {
+   "player": "Nets",
+   "toOrg": "ac-my",
+   "fromOrg": "omg",
+   "basis": "two_sources_combined",
+   "status": "verified_secondary",
+   "text": "Omega melepas Nets yang pindah ke tim MPL Malaysia (PH); AC Esports mencantumkan Nets (MY)",
+   "sources": [
+    "dot_ph_rost",
+    "joytify"
+   ]
+  },
+  {
+   "player": "Jeymz",
+   "toOrg": "btrm",
+   "fromOrg": "omg",
+   "basis": "two_sources_combined",
+   "status": "verified_secondary",
+   "text": "Omega melepas Jeymz yang pindah ke tim MPL Malaysia (PH); Bigetron MY mencantumkan Jeymz (MY)",
+   "sources": [
+    "dot_ph_rost",
+    "joytify"
+   ]
+  },
+  {
+   "player": "Koyl",
+   "alias": "Koyly",
+   "toOrg": "rora-ph",
+   "fromOrg": "pro-kh",
+   "basis": "explicit",
+   "status": "verified_secondary",
+   "text": "Koyl dikenal dari playoff MSC bersama PRO Esports (roster MSC menulis \"Koyly\"); kini jungler Aurora Gaming PH",
+   "sources": [
+    "dot_ph_rost",
+    "wk_msc"
+   ]
+  },
+  {
+   "player": "Dolynn",
+   "toOrg": "rey",
+   "fromOrg": "dewa",
+   "basis": "nickname_only",
+   "status": "unverified",
+   "text": "Kayn menggantikan Dolynn di Dewa United; Team Rey (MY) mencantumkan Dolynn. Sumber tidak menyatakan keduanya orang yang sama/pindah",
+   "sources": [
+    "dot_id_rost",
+    "joytify"
+   ]
+  },
+  {
+   "player": "LanceCy",
+   "toOrg": "apbr",
+   "fromOrg": "tnc",
+   "basis": "nickname_only",
+   "status": "unverified",
+   "text": "LanceCy meninggalkan TNC; AP.Bren mencantumkan LanceCy. Tujuan tidak dinyatakan eksplisit",
+   "sources": [
+    "dot_ph_rost"
+   ]
+  },
+  {
+   "player": "3Mar",
+   "toOrg": "flash-my",
+   "fromOrg": "tnc",
+   "basis": "nickname_only",
+   "status": "unverified",
+   "text": "3Mar meninggalkan TNC; Team Flash (MY) mencantumkan 3Mar. Tujuan tidak dinyatakan eksplisit",
+   "sources": [
+    "dot_ph_rost",
+    "joytify"
+   ]
+  },
+  {
+   "player": "Ryzaa",
+   "toOrg": "evos",
+   "fromOrg": "btr",
+   "basis": "nickname_only",
+   "status": "unverified",
+   "text": "Ryzaa tercatat sub Vitality di MSC 2026 (Jul) dan sub EVOS di roster S18 (Agu); tidak ada pernyataan transfer",
+   "sources": [
+    "wk_msc",
+    "dot_id_rost"
+   ]
+  }
+ ]
+}

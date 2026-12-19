@@ -44,7 +44,7 @@ Model pertandingan (rancangan awal): kekuatan tim = atribut pemain × kecocokan 
 
 **AI:** berbasis aturan dan skor utilitas, punya kepribadian (hemat, agresif, pembina muda) dan anggaran sama ketat dengan pemain. Tanpa API AI.
 
-## Rancangan database (konseptual; skema final Tahap 5)
+## Rancangan database (konseptual; skema final Tahap 6)
 | Kelompok | Entitas |
 |---|---|
 | Akun | profiles |
@@ -71,7 +71,7 @@ mlbb-esports-manager/
 ├─ data/  (raw/, processed/, schemas/)
 ├─ scripts/          # Python
 ├─ e2e/
-├─ docs/             # dokumentasi (dipindah ke sini di Tahap 4)
+├─ docs/             # dokumentasi (dipindah ke sini di Tahap 5)
 └─ .github/workflows/
 ```
 
@@ -81,7 +81,7 @@ mlbb-esports-manager/
 | Inti | react 19.3, react-router 8.5, @supabase/supabase-js 2.120, @tanstack/react-query 5.108, zod 4.6 |
 | UI | tailwindcss 4.3, shadcn 4.24, lucide-react 1.94, react-hook-form |
 | Dev | vite 8.4, typescript 6.0, eslint, prettier, vitest 5.1, Testing Library, @playwright/test 1.66, supabase CLI 3.6 |
-| Data | Python 3, pydantic; pustaka pengambilan data dipilih di Tahap 5 |
+| Data | Python 3, pydantic; pustaka pengambilan data dipilih di Tahap 6 |
 
 **Node:** minimal 22.22 (syarat react-router 8 dan supabase-js). Docker diperlukan untuk Supabase lokal; tanpa Docker gunakan proyek cloud gratis khusus pengembangan.
 

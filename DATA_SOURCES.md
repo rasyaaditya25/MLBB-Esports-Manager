@@ -53,3 +53,16 @@ Dikumpulkan 17 Desember 2026. Sumber yang halamannya dibaca penuh ditandai **pen
 | mt363, mt389 | MOONTON (lihat Tahap 2) | resmi | penuh / cuplikan | peserta MY S18, juara MENA S10 |
 
 **Aturan yang dipakai di dataset:** setiap record menyimpan `sources` (nama, URL, status), `collectedAt`, dan `status`. Status record `resmi` hanya bila semua sumbernya resmi. Logo dan foto selalu placeholder berstatus `perlu_izin_aset`; tidak ada gambar yang diunduh.
+
+# Tambahan Tahap 4
+Registri sumber lengkap (24 sumber, dengan domain, keandalan, dan cara akses) ada di `data/normalized/sources.json`.
+
+| ID | Sumber | Status | Akses | Dipakai untuk |
+|---|---|---|---|---|
+| dot_id_rost | [Dot Esports – roster dan staf MPL ID S18](https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players) | sekunder | penuh | staf 9 tim ID, pernyataan transfer |
+| dot_ph_rost | [Dot Esports – roster dan staf MPL PH S18](https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players) | sekunder | penuh | staf 8 tim PH, pernyataan transfer |
+| vcg_navi, vcg_ae, vcg_onic | VCGamers (roster NAVI, Alter Ego, ONIC) | sekunder | cuplikan | penguat staf |
+| medcom_rrq | Medcom (roster RRQ) | sekunder | cuplikan | penguat staf |
+| dunia_rost | DuniaGames (roster 9 tim) | sekunder | cuplikan | penguat staf Dewa United |
+
+Keandalan: **high** = domain resmi MOONTON/MPL; **medium** = media/wiki mapan; **low** = blog komersial atau agregator. Hanya `en.moonton.com` dan `id-mpl.com` yang boleh berstatus Verified Official (divalidasi otomatis).

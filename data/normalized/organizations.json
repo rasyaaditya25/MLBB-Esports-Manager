@@ -1,0 +1,3211 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "data/*.json + data/supplements/*.json",
+ "collectedAt": "2026-12-17",
+ "statusLabels": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "organizations": [
+  {
+   "id": "btr",
+   "dataClass": "fact",
+   "name": "Bigetron by Vitality",
+   "displayName": "Bigetron by Vitality",
+   "slug": "bigetron-by-vitality",
+   "shortName": "BTR",
+   "brandKey": "bigetron",
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "btrm",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "5–8 (tampil sebagai Team Vitality)",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Nama di MSC/EWC: Team Vitality (aturan Esports World Cup Club Championship; Bigetron dibeli organisasi Prancis pada 2025 menurut Wikipedia)."
+   ]
+  },
+  {
+   "id": "onic-id",
+   "dataClass": "fact",
+   "name": "ONIC",
+   "displayName": "ONIC ID",
+   "slug": "onic-id",
+   "shortName": "ONIC",
+   "brandKey": "onic",
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "onic-ph",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 2",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "geek-id",
+   "dataClass": "fact",
+   "name": "Geek Fam ID",
+   "displayName": "Geek Fam ID",
+   "slug": "geek-fam-id",
+   "shortName": "GEEK",
+   "brandKey": null,
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Peringkat 9",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "tlid",
+   "dataClass": "fact",
+   "name": "Team Liquid ID",
+   "displayName": "Team Liquid ID",
+   "slug": "team-liquid-id",
+   "shortName": "TLID",
+   "brandKey": "team-liquid",
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "tlph",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "evos",
+   "dataClass": "fact",
+   "name": "EVOS",
+   "displayName": "EVOS",
+   "slug": "evos",
+   "shortName": "EVOS",
+   "brandKey": null,
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "dewa",
+   "dataClass": "fact",
+   "name": "Dewa United Esports",
+   "displayName": "Dewa United Esports",
+   "slug": "dewa-united-esports",
+   "shortName": "DEWA",
+   "brandKey": null,
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Peringkat 7",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "ae",
+   "dataClass": "fact",
+   "name": "Alter Ego",
+   "displayName": "Alter Ego",
+   "slug": "alter-ego",
+   "shortName": "AE",
+   "brandKey": null,
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 7",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "navi",
+   "dataClass": "fact",
+   "name": "Natus Vincere",
+   "displayName": "Natus Vincere",
+   "slug": "natus-vincere",
+   "shortName": "NAVI",
+   "brandKey": null,
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 8",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "rrq",
+   "dataClass": "fact",
+   "name": "RRQ Hoshi",
+   "displayName": "RRQ Hoshi",
+   "slug": "rrq-hoshi",
+   "shortName": "RRQ",
+   "brandKey": "rrq",
+   "region": "Indonesia",
+   "regionCode": "ID",
+   "league": "MPL Indonesia",
+   "editionId": "mpl-id-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "rrq-tora",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Indonesia",
+     "season": "S17",
+     "result": "Peringkat 9",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Indonesia",
+     "season": "S18",
+     "result": "Peringkat 8",
+     "sources": [
+      {
+       "id": "dot_id",
+       "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id",
+      "name": "Dot Esports – MPL ID S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "tlph",
+   "dataClass": "fact",
+   "name": "Team Liquid PH",
+   "displayName": "Team Liquid PH",
+   "slug": "team-liquid-ph",
+   "shortName": "TLPH",
+   "brandKey": "team-liquid",
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "tlid",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "13–16",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "flcn-ph",
+   "dataClass": "fact",
+   "name": "Team Falcons PH",
+   "displayName": "Team Falcons PH",
+   "slug": "team-falcons-ph",
+   "shortName": "FLCP",
+   "brandKey": "team-falcons",
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "flcn-mena",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Peringkat 2",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "onic-ph",
+   "dataClass": "fact",
+   "name": "ONIC PH",
+   "displayName": "ONIC PH",
+   "slug": "onic-ph",
+   "shortName": "ONPH",
+   "brandKey": "onic",
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "onic-id",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "rora-ph",
+   "dataClass": "fact",
+   "name": "Aurora Gaming PH",
+   "displayName": "Aurora Gaming PH",
+   "slug": "aurora-gaming-ph",
+   "shortName": "RORA",
+   "brandKey": null,
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "omg",
+   "dataClass": "fact",
+   "name": "Omega Esports",
+   "displayName": "Omega Esports",
+   "slug": "omega-esports",
+   "shortName": "OMG",
+   "brandKey": null,
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 6",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "tnc",
+   "dataClass": "fact",
+   "name": "TNC Pro Team",
+   "displayName": "TNC Pro Team",
+   "slug": "tnc-pro-team",
+   "shortName": "TNC",
+   "brandKey": null,
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Peringkat 8",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 5",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "apbr",
+   "dataClass": "fact",
+   "name": "AP.Bren",
+   "displayName": "AP.Bren",
+   "slug": "ap-bren",
+   "shortName": "APBR",
+   "brandKey": null,
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "Peringkat 7",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 7",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "twph",
+   "dataClass": "fact",
+   "name": "Twisted Minds PH",
+   "displayName": "Twisted Minds PH",
+   "slug": "twisted-minds-ph",
+   "shortName": "TWPH",
+   "brandKey": null,
+   "region": "Filipina",
+   "regionCode": "PH",
+   "league": "MPL Philippines",
+   "editionId": "mpl-ph-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Philippines",
+     "season": "S17",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "dot_ph",
+       "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+       "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Philippines",
+     "season": "S18",
+     "result": "Peringkat 8",
+     "sources": [
+      {
+       "id": "esg_ph",
+       "name": "esports.gg – hasil akhir playoff MPL PH S18",
+       "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph",
+      "name": "Dot Esports – MPL PH S18 (tim dan roster)",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-schedule-results-standings",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "esg_ph",
+      "name": "esports.gg – hasil akhir playoff MPL PH S18",
+      "url": "https://esports.gg/news/mobile-legends-bang-bang/mpl-ph-season-18-playoffs/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "srg",
+   "dataClass": "fact",
+   "name": "Selangor Red Giants",
+   "displayName": "Selangor Red Giants",
+   "slug": "selangor-red-giants",
+   "shortName": "SRG",
+   "brandKey": null,
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S17",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "9–12",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "rey",
+   "dataClass": "fact",
+   "name": "Team Rey",
+   "displayName": "Team Rey",
+   "slug": "team-rey",
+   "shortName": "REY",
+   "brandKey": null,
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "vms",
+   "dataClass": "fact",
+   "name": "Team Vamos",
+   "displayName": "Team Vamos",
+   "slug": "team-vamos",
+   "shortName": "VMS",
+   "brandKey": null,
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S17",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Peringkat 3",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "5–8",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "btrm",
+   "dataClass": "fact",
+   "name": "Bigetron MY by VIT",
+   "displayName": "Bigetron MY by VIT",
+   "slug": "bigetron-my-by-vit",
+   "shortName": "BTRM",
+   "brandKey": "bigetron",
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "btr",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Peringkat 4",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hubungan dengan Bigetron by Vitality (ID) tidak dinyatakan sumber; jangan digabung."
+   ]
+  },
+  {
+   "id": "flash-my",
+   "dataClass": "fact",
+   "name": "Team Flash",
+   "displayName": "Team Flash MY",
+   "slug": "team-flash-my",
+   "shortName": "FL",
+   "brandKey": "team-flash",
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "flash-kh",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Esports Charts menandai Team Flash sebagai Singapura; hubungan dengan Team Flash KH tidak terverifikasi."
+   ]
+  },
+  {
+   "id": "ig-my",
+   "dataClass": "fact",
+   "name": "Invictus Gaming",
+   "displayName": "Invictus Gaming",
+   "slug": "invictus-gaming",
+   "shortName": "iG",
+   "brandKey": null,
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "5–6",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "ac-my",
+   "dataClass": "fact",
+   "name": "AC Esports",
+   "displayName": "AC Esports",
+   "slug": "ac-esports",
+   "shortName": "AC",
+   "brandKey": null,
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Peringkat 7",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Roster hanya sebagian (Nets, Martzy)."
+   ]
+  },
+  {
+   "id": "rrq-tora",
+   "dataClass": "fact",
+   "name": "RRQ Tora",
+   "displayName": "RRQ Tora",
+   "slug": "rrq-tora",
+   "shortName": "RRQT",
+   "brandKey": "rrq",
+   "region": "Malaysia",
+   "regionCode": "MY",
+   "league": "MPL Malaysia",
+   "editionId": "mpl-my-s18",
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "rrq",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL Malaysia",
+     "season": "S18",
+     "result": "Peringkat 8",
+     "sources": [
+      {
+       "id": "lq_my",
+       "name": "Liquipedia – MPL MY S18",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt363",
+      "name": "MOONTON – MPL MY S18",
+      "url": "https://en.moonton.com/news/363.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "esv",
+      "name": "Esportsverse – daftar peserta MPL MY S18",
+      "url": "https://www.esportsverse.live/tournaments/mlbb/mpl-malaysia-season-18/regular-season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "lq_my",
+      "name": "Liquipedia – MPL MY S18",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Malaysia/Season_18",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "flcn-mena",
+   "dataClass": "fact",
+   "name": "Team Falcons",
+   "displayName": "Team Falcons MENA",
+   "slug": "team-falcons-mena",
+   "shortName": null,
+   "brandKey": "team-falcons",
+   "region": "MENA",
+   "regionCode": "MENA",
+   "league": "MPL MENA",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "flcn-ph",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [
+    {
+     "competition": "MPL MENA",
+     "season": "S9",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MPL MENA",
+     "season": "S10",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "mt389",
+       "name": "MOONTON – MPL MENA S10 dan Qiddiya",
+       "url": "https://en.moonton.com/news/389.html",
+       "status": "verified_official"
+      }
+     ],
+     "status": "verified_official",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "9–12",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt389",
+      "name": "MOONTON – MPL MENA S10 dan Qiddiya",
+      "url": "https://en.moonton.com/news/389.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "lq_mena",
+      "name": "Liquipedia – MPL MENA S10",
+      "url": "https://liquipedia.net/mobilelegends/MPL/MENA/Season_10",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "titan-mena",
+   "dataClass": "fact",
+   "name": "Titan Esports Club",
+   "displayName": "Titan Esports Club",
+   "slug": "titan-esports-club",
+   "shortName": null,
+   "brandKey": null,
+   "region": "MENA",
+   "regionCode": "MENA",
+   "league": "MPL MENA",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL MENA",
+     "season": "S10",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "mt389",
+       "name": "MOONTON – MPL MENA S10 dan Qiddiya",
+       "url": "https://en.moonton.com/news/389.html",
+       "status": "verified_official"
+      }
+     ],
+     "status": "verified_official",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "mt389",
+      "name": "MOONTON – MPL MENA S10 dan Qiddiya",
+      "url": "https://en.moonton.com/news/389.html",
+      "status": "verified_official"
+     },
+     {
+      "id": "lq_mena",
+      "name": "Liquipedia – MPL MENA S10",
+      "url": "https://liquipedia.net/mobilelegends/MPL/MENA/Season_10",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Runner-up S10 menurut rilis MOONTON."
+   ]
+  },
+  {
+   "id": "geekay-mena",
+   "dataClass": "fact",
+   "name": "Geekay Esports",
+   "displayName": "Geekay Esports",
+   "slug": "geekay-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "MENA",
+   "regionCode": "MENA",
+   "league": "MPL MENA",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL MENA",
+     "season": "S9",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "13–16",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peserta MPL MENA S10 tidak diverifikasi untuk Geekay; hanya S9 yang tercatat."
+   ]
+  },
+  {
+   "id": "pro-kh",
+   "dataClass": "fact",
+   "name": "PRO Esports",
+   "displayName": "PRO Esports",
+   "slug": "pro-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Cambodia",
+     "season": "S10",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "lq_kh10",
+       "name": "Liquipedia – MPL KH S10 Playoffs",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "5–8",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "galaxy-legends-kh",
+   "dataClass": "fact",
+   "name": "Galaxy Legends",
+   "displayName": "Galaxy Legends",
+   "slug": "galaxy-legends",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Cambodia",
+     "season": "S10",
+     "result": "Runner-up",
+     "sources": [
+      {
+       "id": "lq_kh10",
+       "name": "Liquipedia – MPL KH S10 Playoffs",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "cfu-kh",
+   "dataClass": "fact",
+   "name": "CFU Gaming",
+   "displayName": "CFU Gaming",
+   "slug": "cfu-gaming",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Cambodia",
+     "season": "S10",
+     "result": "Peserta playoff (hasil akhir tidak diambil)",
+     "sources": [
+      {
+       "id": "lq_kh10",
+       "name": "Liquipedia – MPL KH S10 Playoffs",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "vigor-apex-kh",
+   "dataClass": "fact",
+   "name": "Vigor Apex",
+   "displayName": "Vigor Apex",
+   "slug": "vigor-apex",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Cambodia",
+     "season": "S10",
+     "result": "Peserta playoff",
+     "sources": [
+      {
+       "id": "lq_kh10",
+       "name": "Liquipedia – MPL KH S10 Playoffs",
+       "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "valhalla-kh",
+   "dataClass": "fact",
+   "name": "Valhalla",
+   "displayName": "Valhalla",
+   "slug": "valhalla",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "flash-kh",
+   "dataClass": "fact",
+   "name": "Team Flash KH",
+   "displayName": "Team Flash KH",
+   "slug": "team-flash-kh",
+   "shortName": null,
+   "brandKey": "team-flash",
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [
+    {
+     "orgId": "flash-my",
+     "basis": "name_similarity",
+     "status": "unverified"
+    }
+   ],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh11",
+      "name": "Liquipedia – MPL KH S11",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hubungan dengan Team Flash (MPL MY) tidak terverifikasi.",
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "tnr-kh",
+   "dataClass": "fact",
+   "name": "TNR Esports",
+   "displayName": "TNR Esports",
+   "slug": "tnr-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh11",
+      "name": "Liquipedia – MPL KH S11",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "rvz-kh",
+   "dataClass": "fact",
+   "name": "Team RVZ",
+   "displayName": "Team RVZ",
+   "slug": "team-rvz",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh11",
+      "name": "Liquipedia – MPL KH S11",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "galaxy-phoenix-kh",
+   "dataClass": "fact",
+   "name": "Galaxy Phoenix",
+   "displayName": "Galaxy Phoenix",
+   "slug": "galaxy-phoenix",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Kamboja",
+   "regionCode": "KH",
+   "league": "MPL Cambodia",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_kh10",
+      "name": "Liquipedia – MPL KH S10 Playoffs",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_10/Playoffs",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan hasil MPL KH S10/S11; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "ignite-sg",
+   "dataClass": "fact",
+   "name": "IGNITE Gaming",
+   "displayName": "IGNITE Gaming",
+   "slug": "ignite-gaming",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [
+    {
+     "competition": "MPL Singapore",
+     "season": "S11",
+     "result": "Juara",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    },
+    {
+     "competition": "MSC",
+     "season": "2026",
+     "result": "13–16",
+     "sources": [
+      {
+       "id": "wk_msc",
+       "name": "Wikipedia – MSC 2026 (roster turnamen)",
+       "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+       "status": "verified_secondary"
+      }
+     ],
+     "status": "verified_secondary",
+     "collectedAt": "2026-12-17"
+    }
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "absolute-zero-sg",
+   "dataClass": "fact",
+   "name": "Absolute Zero",
+   "displayName": "Absolute Zero",
+   "slug": "absolute-zero",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "evil-sg",
+   "dataClass": "fact",
+   "name": "Evil",
+   "displayName": "Evil",
+   "slug": "evil",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "kingdom-sg",
+   "dataClass": "fact",
+   "name": "Kingdom Esports",
+   "displayName": "Kingdom Esports",
+   "slug": "kingdom-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "lefaucheux-sg",
+   "dataClass": "fact",
+   "name": "Lefaucheux Esports",
+   "displayName": "Lefaucheux Esports",
+   "slug": "lefaucheux-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "sindicate-sg",
+   "dataClass": "fact",
+   "name": "Sindicate Esports",
+   "displayName": "Sindicate Esports",
+   "slug": "sindicate-esports",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  },
+  {
+   "id": "nexora-sg",
+   "dataClass": "fact",
+   "name": "Nexora",
+   "displayName": "Nexora",
+   "slug": "nexora",
+   "shortName": null,
+   "brandKey": null,
+   "region": "Singapura",
+   "regionCode": "SG",
+   "league": "MPL Singapore",
+   "editionId": null,
+   "country": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "founded": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "logo": {
+     "url": null,
+     "placeholder": "default-org",
+     "status": "permission_required"
+    }
+   },
+   "relatedOrgs": [],
+   "competitionHistory": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "lq_sg",
+      "name": "Liquipedia – MPL SG S12",
+      "url": "https://liquipedia.net/mobilelegends/MPL/Singapore/Season_12/Regular_Season",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Hanya organisasi yang muncul di cuplikan MPL SG S12; daftar peserta lengkap tidak tersedia."
+   ]
+  }
+ ]
+}

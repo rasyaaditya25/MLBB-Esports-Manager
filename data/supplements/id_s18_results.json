@@ -1,0 +1,130 @@
+{
+ "competition": "MPL Indonesia",
+ "season": "S18",
+ "collectedAt": "2026-12-17",
+ "source": "dot_id",
+ "note": "Dipakai hanya untuk validasi silang statistik pemain; diambil dari halaman Dot Esports yang sudah dibaca di Tahap 3.",
+ "regularStandings": [
+  {
+   "orgId": "tlid",
+   "matchW": 12,
+   "matchL": 4,
+   "gameW": 26,
+   "gameL": 11
+  },
+  {
+   "orgId": "navi",
+   "matchW": 12,
+   "matchL": 4,
+   "gameW": 25,
+   "gameL": 12
+  },
+  {
+   "orgId": "ae",
+   "matchW": 10,
+   "matchL": 6,
+   "gameW": 23,
+   "gameL": 13
+  },
+  {
+   "orgId": "btr",
+   "matchW": 10,
+   "matchL": 6,
+   "gameW": 21,
+   "gameL": 18
+  },
+  {
+   "orgId": "evos",
+   "matchW": 8,
+   "matchL": 8,
+   "gameW": 19,
+   "gameL": 21
+  },
+  {
+   "orgId": "onic-id",
+   "matchW": 7,
+   "matchL": 9,
+   "gameW": 19,
+   "gameL": 21
+  },
+  {
+   "orgId": "dewa",
+   "matchW": 5,
+   "matchL": 11,
+   "gameW": 14,
+   "gameL": 25
+  },
+  {
+   "orgId": "rrq",
+   "matchW": 4,
+   "matchL": 12,
+   "gameW": 14,
+   "gameL": 27
+  },
+  {
+   "orgId": "geek-id",
+   "matchW": 4,
+   "matchL": 12,
+   "gameW": 13,
+   "gameL": 26
+  }
+ ],
+ "playoffSeries": [
+  {
+   "id": "R1A",
+   "winner": "ae",
+   "loser": "onic-id",
+   "winnerGames": 3,
+   "loserGames": 1
+  },
+  {
+   "id": "R1B",
+   "winner": "btr",
+   "loser": "evos",
+   "winnerGames": 3,
+   "loserGames": 2
+  },
+  {
+   "id": "UBSF2",
+   "winner": "navi",
+   "loser": "ae",
+   "winnerGames": 3,
+   "loserGames": 1
+  },
+  {
+   "id": "UBSF1",
+   "winner": "tlid",
+   "loser": "btr",
+   "winnerGames": 3,
+   "loserGames": 1
+  },
+  {
+   "id": "LBSF",
+   "winner": "btr",
+   "loser": "ae",
+   "winnerGames": 3,
+   "loserGames": 2
+  },
+  {
+   "id": "UBF",
+   "winner": "navi",
+   "loser": "tlid",
+   "winnerGames": 3,
+   "loserGames": 2
+  },
+  {
+   "id": "LBF",
+   "winner": "btr",
+   "loser": "tlid",
+   "winnerGames": 4,
+   "loserGames": 3
+  },
+  {
+   "id": "GF",
+   "winner": "btr",
+   "loser": "navi",
+   "winnerGames": 4,
+   "loserGames": 3
+  }
+ ]
+}

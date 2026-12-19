@@ -1,0 +1,1548 @@
+{
+ "generatedFor": "data/normalized",
+ "totalChecks": 26640,
+ "groups": [
+  {
+   "check": 1,
+   "name": "Validasi sumber",
+   "checks": 2335,
+   "error": 0,
+   "warning": 59,
+   "info": 16,
+   "result": "WARN"
+  },
+  {
+   "check": 2,
+   "name": "Duplikasi organisasi",
+   "checks": 59,
+   "error": 0,
+   "warning": 0,
+   "info": 2,
+   "result": "PASS"
+  },
+  {
+   "check": 3,
+   "name": "Duplikasi pemain",
+   "checks": 63,
+   "error": 0,
+   "warning": 1,
+   "info": 3,
+   "result": "WARN"
+  },
+  {
+   "check": 4,
+   "name": "Normalisasi nama organisasi",
+   "checks": 176,
+   "error": 0,
+   "warning": 0,
+   "info": 22,
+   "result": "PASS"
+  },
+  {
+   "check": 5,
+   "name": "Normalisasi nickname",
+   "checks": 564,
+   "error": 0,
+   "warning": 7,
+   "info": 7,
+   "result": "WARN"
+  },
+  {
+   "check": 6,
+   "name": "Validasi posisi",
+   "checks": 770,
+   "error": 0,
+   "warning": 6,
+   "info": 2,
+   "result": "WARN"
+  },
+  {
+   "check": 7,
+   "name": "Validasi roster per musim",
+   "checks": 829,
+   "error": 0,
+   "warning": 16,
+   "info": 21,
+   "result": "WARN"
+  },
+  {
+   "check": 8,
+   "name": "Validasi statistik",
+   "checks": 363,
+   "error": 0,
+   "warning": 0,
+   "info": 7,
+   "result": "PASS"
+  },
+  {
+   "check": 9,
+   "name": "Pemeriksaan URL sumber",
+   "checks": 72,
+   "error": 0,
+   "warning": 1,
+   "info": 3,
+   "result": "WARN"
+  },
+  {
+   "check": 10,
+   "name": "Kelengkapan metadata",
+   "checks": 2798,
+   "error": 0,
+   "warning": 0,
+   "info": 0,
+   "result": "PASS"
+  },
+  {
+   "check": 11,
+   "name": "Izin foto dan logo",
+   "checks": 977,
+   "error": 0,
+   "warning": 0,
+   "info": 0,
+   "result": "PASS"
+  },
+  {
+   "check": 12,
+   "name": "Fakta vs atribut simulasi",
+   "checks": 17634,
+   "error": 0,
+   "warning": 0,
+   "info": 0,
+   "result": "PASS"
+  }
+ ],
+ "coverage": {
+  "pemain: nama asli": [
+   60,
+   188
+  ],
+  "pemain: posisi": [
+   186,
+   188
+  ],
+  "pemain: ≥2 sumber": [
+   83,
+   188
+  ],
+  "organisasi: negara": [
+   0,
+   44
+  ],
+  "organisasi: riwayat kompetisi": [
+   33,
+   44
+  ],
+  "organisasi: punya roster": [
+   29,
+   44
+  ],
+  "organisasi: punya staf": [
+   27,
+   44
+  ],
+  "pemain: statistik": [
+   66,
+   188
+  ]
+ },
+ "findings": [
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-vms-sizkaa",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-vms-eyymal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-lehtzy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-superkenn",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-yehezkiel",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-aj",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-izzshiki",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-loleal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rrq-tora-addboy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-jeymz",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-chibii",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-zieyy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-cikugais",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-amzziq",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-btrm-grboy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-3mar",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-garyy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-uk1r",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-vanix",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-xorn",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-flash-my-osker",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-ye3",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-rezza",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-lunnn",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-treacky",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-rokji",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-rough",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ig-my-atannn",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-smooth",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-jwen",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-dolynn",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-kyym",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-cliveee",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-rey-novaxcobar",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ac-my-nets",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "pl-ac-my-martzy",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-srg-s18-arcadia",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-srg-s18-ozoraveki",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-srg-s18-winter",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-vms-s18-valdo",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-vms-s18-p4kbet",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-rrq-tora-s18-sasa",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-rrq-tora-s18-haru",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-btrm-s18-kenji",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-btrm-s18-cody-banks",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-btrm-s18-somnus",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-rey-s18-saintdelucaz",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-rey-s18-xinhan",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-ac-my-s18-sorapayung",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-ac-my-s18-pauuu",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "co-ac-my-s18-wasabi",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-srg-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-vms-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-rrq-tora-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-btrm-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-flash-my-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-ig-my-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-rey-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "warning",
+   "code": "LOW_RELIABILITY_ONLY",
+   "subject": "ro-ac-my-awal",
+   "message": "seluruh sumber berkeandalan rendah: joytify",
+   "fix": "cari sumber kedua atau sumber resmi"
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "vcg_navi",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "vcg_ae",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "vcg_onic",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "medcom_rrq",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "dunia_rost",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "esg_ph",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "esv",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_my",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "mt389",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_mena",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_kh10",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_kh11",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_sg",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "dunia",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "lq_id",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 1,
+   "severity": "info",
+   "code": "SRC_SNIPPET_ONLY",
+   "subject": "wk_ph",
+   "message": "hanya dibaca lewat cuplikan pencarian, halaman penuh belum dibaca",
+   "fix": null
+  },
+  {
+   "check": 2,
+   "severity": "info",
+   "code": "ORG_SAME_BRAND",
+   "subject": "flcn-ph/flcn-mena",
+   "message": "merek mirip (Team Falcons PH / Team Falcons); dipisah sebagai organisasi berbeda, hubungan Unverified",
+   "fix": null
+  },
+  {
+   "check": 2,
+   "severity": "info",
+   "code": "ORG_SAME_BRAND",
+   "subject": "flash-my/flash-kh",
+   "message": "merek mirip (Team Flash / Team Flash KH); dipisah sebagai organisasi berbeda, hubungan Unverified",
+   "fix": null
+  },
+  {
+   "check": 3,
+   "severity": "warning",
+   "code": "PLAYER_POSSIBLE_SAME",
+   "subject": "pl-btr-ryzaa,pl-evos-ryzaa",
+   "message": "nickname sama, kemungkinan orang yang sama, tidak terbukti; dipisah",
+   "fix": "cari sumber yang menyatakan transfer"
+  },
+  {
+   "check": 3,
+   "severity": "info",
+   "code": "PLAYER_HOMONYM_ALLOWED",
+   "subject": "pl-navi-joshuaa,pl-rrq-joshua",
+   "message": "Joshua (RRQ EXP) dan Joshuaa (NAVI jungler) pemain berbeda: lane berbeda, keduanya main di musim yang sama",
+   "fix": null
+  },
+  {
+   "check": 3,
+   "severity": "info",
+   "code": "PLAYER_NEAR_DISTINCT",
+   "subject": "pl-tlid-kevin/pl-tlid-keven",
+   "message": "kevin dan keven berbeda: keduanya punya statistik bermain di tim yang sama",
+   "fix": null
+  },
+  {
+   "check": 3,
+   "severity": "info",
+   "code": "PLAYER_CROSS_REGION_DISTINCT",
+   "subject": "pl-tlph-sanji,pl-flcn-mena-sanji",
+   "message": "nickname sama di region berbeda, nama asli berbeda: orang berbeda",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_DISPLAY_DIFFERS",
+   "subject": "onic-id",
+   "message": "nama sumber \"ONIC\" -> tampilan \"ONIC ID\" (merek lintas region diberi kode region)",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_DISPLAY_DIFFERS",
+   "subject": "flash-my",
+   "message": "nama sumber \"Team Flash\" -> tampilan \"Team Flash MY\" (merek lintas region diberi kode region)",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_DISPLAY_DIFFERS",
+   "subject": "flcn-mena",
+   "message": "nama sumber \"Team Falcons\" -> tampilan \"Team Falcons MENA\" (merek lintas region diberi kode region)",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "flcn-mena",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "titan-mena",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "geekay-mena",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "pro-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "galaxy-legends-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "cfu-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "vigor-apex-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "valhalla-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "flash-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "tnr-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "rvz-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "galaxy-phoenix-kh",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "ignite-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "absolute-zero-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "evil-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "kingdom-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "lefaucheux-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "sindicate-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 4,
+   "severity": "info",
+   "code": "ORG_NO_SHORTNAME",
+   "subject": "nexora-sg",
+   "message": "singkatan tidak tersedia",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-btr-morenooo",
+   "message": "varian berbeda huruf: ['MORENOOO', 'Moreno'] (tampilan \"Morenooo\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-btr-morenooo",
+   "message": "kapitalisasi diturunkan dari ejaan resmi MORENOOO",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-btr-emann",
+   "message": "kapitalisasi diturunkan dari ejaan resmi EMANN",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-onic-id-lutpi",
+   "message": "varian berbeda huruf: ['LUTPI', 'Lutpi', 'Lutpiii'] (tampilan \"Lutpi\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-onic-id-ssamuel",
+   "message": "varian berbeda huruf: ['SSAMUEL', 'SamueL', 'Ssamuel'] (tampilan \"Ssamuel\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-geek-id-aboyy",
+   "message": "varian berbeda huruf: ['A B O Y', 'ABOYY'] (tampilan \"Aboyy\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-geek-id-aboyy",
+   "message": "kapitalisasi diturunkan dari ejaan resmi ABOYY",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-evos-rendyyy",
+   "message": "varian berbeda huruf: ['RENDYYY', 'Rendyy'] (tampilan \"Rendyyy\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-evos-rendyyy",
+   "message": "kapitalisasi diturunkan dari ejaan resmi RENDYYY",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-navi-aprho",
+   "message": "varian berbeda huruf: ['APHRO', 'APRHO'] (tampilan \"Aprho\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-navi-aprho",
+   "message": "kapitalisasi diturunkan dari ejaan resmi APRHO",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "warning",
+   "code": "NICK_VARIANT_CONFLICT",
+   "subject": "pl-navi-joshuaa",
+   "message": "varian berbeda huruf: ['Joshua', 'Joshuaa'] (tampilan \"Joshuaa\")",
+   "fix": "konfirmasi ejaan IGN dari sumber resmi"
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-geek-id-maykidss",
+   "message": "kapitalisasi diturunkan dari ejaan resmi MAYKIDSS",
+   "fix": null
+  },
+  {
+   "check": 5,
+   "severity": "info",
+   "code": "NICK_CASE_DERIVED",
+   "subject": "pl-dewa-shanee",
+   "message": "kapitalisasi diturunkan dari ejaan resmi SHANEE",
+   "fix": null
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "ROLE_MISSING",
+   "subject": "pl-ac-my-nets",
+   "message": "posisi tidak tersedia",
+   "fix": "cari posisi dari sumber roster"
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "ROLE_MISSING",
+   "subject": "pl-ac-my-martzy",
+   "message": "posisi tidak tersedia",
+   "fix": "cari posisi dari sumber roster"
+  },
+  {
+   "check": 6,
+   "severity": "info",
+   "code": "ROLE_FLEX_VS_SPECIFIC",
+   "subject": "pl-btr-miguel",
+   "message": "flex di satu sumber, ['mid'] di sumber lain",
+   "fix": null
+  },
+  {
+   "check": 6,
+   "severity": "info",
+   "code": "ROLE_FLEX_VS_SPECIFIC",
+   "subject": "pl-dewa-rulgood",
+   "message": "flex di satu sumber, ['mid'] di sumber lain",
+   "fix": null
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "LANE_GAMES_MISMATCH",
+   "subject": "evos:exp",
+   "message": "total game lane exp = 50, game tim = 45",
+   "fix": "label lane pada statistik resmi bersifat tetap; pemain mungkin bermain di lane lain"
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "LANE_GAMES_MISMATCH",
+   "subject": "evos:jungle",
+   "message": "total game lane jungle = 40, game tim = 45",
+   "fix": "label lane pada statistik resmi bersifat tetap; pemain mungkin bermain di lane lain"
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "LANE_GAMES_MISMATCH",
+   "subject": "onic-id:mid",
+   "message": "total game lane mid = 39, game tim = 44",
+   "fix": "label lane pada statistik resmi bersifat tetap; pemain mungkin bermain di lane lain"
+  },
+  {
+   "check": 6,
+   "severity": "warning",
+   "code": "LANE_GAMES_MISMATCH",
+   "subject": "onic-id:roam",
+   "message": "total game lane roam = 49, game tim = 44",
+   "fix": "label lane pada statistik resmi bersifat tetap; pemain mungkin bermain di lane lain"
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-btr-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-onic-id-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-geek-id-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-tlid-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-evos-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-dewa-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-ae-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-navi-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_AFTER_START",
+   "subject": "ro-rrq-awal",
+   "message": "snapshot 2026-08-20 setelah musim dimulai (2026-08-14); bukan roster pra-musim murni",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "titan-mena",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "galaxy-legends-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "cfu-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "vigor-apex-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "valhalla-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "flash-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "tnr-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "rvz-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "galaxy-phoenix-kh",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "absolute-zero-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "evil-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "kingdom-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "lefaucheux-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "sindicate-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ORG_NO_ROSTER",
+   "subject": "nexora-sg",
+   "message": "organisasi tanpa roster sama sekali (tidak bisa dimainkan)",
+   "fix": "kumpulkan roster atau jangan impor sebagai tim playable"
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ADDED_MID_SEASON",
+   "subject": "evos",
+   "message": "pemain tambahan di statistik resmi: EgaTzy",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ADDED_MID_SEASON",
+   "subject": "rrq",
+   "message": "pemain tambahan di statistik resmi: Excellent99, Faviannn",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ADDED_MID_SEASON",
+   "subject": "onic-id",
+   "message": "pemain tambahan di statistik resmi: Killuaa",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_DROPPED_IN_STATS",
+   "subject": "ae",
+   "message": "ada di roster awal, tidak di statistik: ['Ivann']",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ADDED_MID_SEASON",
+   "subject": "geek-id",
+   "message": "pemain tambahan di statistik resmi: Frenzyy, Maykidss",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ADDED_MID_SEASON",
+   "subject": "dewa",
+   "message": "pemain tambahan di statistik resmi: Hazle, Shanee",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-vms-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-rrq-tora-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-btrm-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-flash-my-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-ig-my-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "info",
+   "code": "ROSTER_ALTERNATIVES",
+   "subject": "ro-rey-awal",
+   "message": "pemain starter ambigu (rotasi/loan tercantum)",
+   "fix": null
+  },
+  {
+   "check": 7,
+   "severity": "warning",
+   "code": "ROSTER_PARTIAL",
+   "subject": "ro-ac-my-awal",
+   "message": "roster hanya sebagian",
+   "fix": "lengkapi dari sumber"
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-btr-miguel-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-ae-halim-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-ae-reyy-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-dewa-rulgood-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-tlid-anaver-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "STAT_NO_GAMES",
+   "subject": "st-pl-navi-febbb-id18",
+   "message": "terdaftar tetapi tidak bermain",
+   "fix": null
+  },
+  {
+   "check": 8,
+   "severity": "info",
+   "code": "PLAYER_NO_STATS",
+   "subject": "pl-ae-ivann",
+   "message": "pemain ID S18 tanpa baris statistik (tidak dicantumkan di statistik resmi)",
+   "fix": null
+  },
+  {
+   "check": 9,
+   "severity": "warning",
+   "code": "URL_NONCANONICAL",
+   "subject": "vcg_onic",
+   "message": "URL hanya berparameter (https://www.vcgamers.com/news/?p=225080)",
+   "fix": "ganti dengan URL kanonik"
+  },
+  {
+   "check": 9,
+   "severity": "info",
+   "code": "URL_AMP",
+   "subject": "dunia_rost",
+   "message": "halaman AMP; URL kanonik mungkin berbeda",
+   "fix": null
+  },
+  {
+   "check": 9,
+   "severity": "info",
+   "code": "URL_AMP",
+   "subject": "dunia",
+   "message": "halaman AMP; URL kanonik mungkin berbeda",
+   "fix": null
+  },
+  {
+   "check": 9,
+   "severity": "info",
+   "code": "URL_NOT_PROBED",
+   "subject": "semua",
+   "message": "keterjangkauan URL tidak diuji dari sandbox (akses jaringan dibatasi); yang terbukti: 8 URL dibaca penuh, 16 hanya muncul di hasil pencarian",
+   "fix": null
+  }
+ ],
+ "readiness": {
+  "award:ready": 11,
+  "organization:hold": 15,
+  "organization:ready": 29,
+  "player:hold": 2,
+  "player:ready": 114,
+  "player:ready_with_flags": 72,
+  "player_stat:ready": 66,
+  "roster:hold": 1,
+  "roster:ready": 27,
+  "roster:ready_with_flags": 16,
+  "staff:ready": 57,
+  "staff:ready_with_flags": 15
+ }
+}

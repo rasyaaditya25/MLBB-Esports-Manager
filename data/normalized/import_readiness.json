@@ -1,0 +1,2858 @@
+{
+ "schemaVersion": 1,
+ "rules": {
+  "ready": "siap diimpor",
+  "ready_with_flags": "boleh diimpor dengan penanda (kualitas sumber/ambiguitas)",
+  "hold": "jangan diimpor sebagai data playable sebelum diperbaiki"
+ },
+ "records": [
+  {
+   "id": "aw-id18-1t-aran",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-1t-joshuaa",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-2t-drichel",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-2t-kevin",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-mip",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-mvp",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-id18-rookie",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-ph17-fmvp",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-ph17-mvp",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-ph18-fmvp",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "aw-ph18-mvp",
+   "kind": "award",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "absolute-zero-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "ac-my",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ae",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "apbr",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "btr",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "btrm",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "cfu-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "dewa",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "evil-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "evos",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "flash-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "flash-my",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "flcn-mena",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "flcn-ph",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "galaxy-legends-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "galaxy-phoenix-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "geek-id",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "geekay-mena",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ig-my",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ignite-sg",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "kingdom-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "lefaucheux-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "navi",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "nexora-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "omg",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "onic-id",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "onic-ph",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pro-kh",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "rey",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "rora-ph",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "rrq",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "rrq-tora",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "rvz-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "sindicate-sg",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "srg",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "titan-mena",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "tlid",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "tlph",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "tnc",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "tnr-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "twph",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "valhalla-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "vigor-apex-kh",
+   "kind": "organization",
+   "level": "hold",
+   "reasons": [
+    "ORG_NO_ROSTER"
+   ]
+  },
+  {
+   "id": "vms",
+   "kind": "organization",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ac-my-martzy",
+   "kind": "player",
+   "level": "hold",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROLE_MISSING",
+    "ROSTER_PARTIAL"
+   ]
+  },
+  {
+   "id": "pl-ac-my-nets",
+   "kind": "player",
+   "level": "hold",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROLE_MISSING",
+    "ROSTER_PARTIAL"
+   ]
+  },
+  {
+   "id": "pl-ae-affan",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-alexander",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-dalvin",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-dingarai",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-halim",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-ivann",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-nino",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-ae-reyy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-allen",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-escalera",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-jamespangks",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-jmpinkman",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-lancecy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-apbr-shizou",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btr-emann",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btr-finn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btr-miguel",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btr-morenooo",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-btr-nnael",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btr-ryzaa",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "IDENTITY_UNVERIFIED",
+    "PLAYER_POSSIBLE_SAME"
+   ]
+  },
+  {
+   "id": "pl-btr-shogun",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-btrm-amzziq",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-btrm-chibii",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-btrm-cikugais",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-btrm-grboy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-btrm-jeymz",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-btrm-zieyy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-dewa-hazle",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-itoshikesu",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-kayn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-maybeee",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-octa",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-qinn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-rulgood",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-dewa-shanee",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-alberttt",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-drianw",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-egatzy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-erlan",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-muezza",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-evos-rendyyy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-evos-ryzaa",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "IDENTITY_UNVERIFIED",
+    "PLAYER_POSSIBLE_SAME"
+   ]
+  },
+  {
+   "id": "pl-evos-vell",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flash-my-3mar",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flash-my-garyy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flash-my-osker",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flash-my-uk1r",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flash-my-vanix",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flash-my-xorn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-boyet",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-cuffin",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-saano",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-sanji",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-tarzan",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-mena-trolll",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-flcn-ph-ferdz",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flcn-ph-flap",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flcn-ph-hadji",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flcn-ph-kyle",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flcn-ph-owgwen",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-flcn-ph-supermarco",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-aboyy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-geek-id-audytzy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-febriii",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-frenzyy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-kennzyyskie",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-marcel",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-maykidss",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geek-id-nazara",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-geekay-mena-aizn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-geekay-mena-gamba",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-geekay-mena-quanok",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-geekay-mena-shen",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-geekay-mena-xeno",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-geekay-mena-yaga",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ig-my-atannn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-lunnn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-rezza",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-rokji",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-rough",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-treacky",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ig-my-ye3",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-cs",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-diablo",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-drinn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-jay",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-kelvin",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-ignite-sg-roy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-navi-andoryuuu",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-navi-aprho",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-navi-febbb",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-navi-jiizee",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-navi-joshuaa",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-navi-karss",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-navi-zeonn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-cull",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-louis",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-minguin",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-perkziva",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-peuder",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-omg-raizen",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-kairi",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-kelra",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-kiboy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-killuaa",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-lutpi",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-onic-id-sanz",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-id-ssamuel",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "NICK_VARIANT_CONFLICT"
+   ]
+  },
+  {
+   "id": "pl-onic-ph-brusko",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-dann",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-k1ngkong",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-kirk",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-savero",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-superfrince",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-onic-ph-superyoshi",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-pro-kh-imbadeejay",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-pro-kh-kouzen",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-pro-kh-ppppp",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-pro-kh-saa",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-pro-kh-sryimfelix",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_MSC_ONLY"
+   ]
+  },
+  {
+   "id": "pl-rey-cliveee",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rey-dolynn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rey-jwen",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rey-kyym",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rey-novaxcobar",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rey-smooth",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rora-ph-domeng",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rora-ph-koyl",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rora-ph-light",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rora-ph-nathzz",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rora-ph-yecs",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rora-ph-yue",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-arthur",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-clayyy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-demonkite",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-excellent99",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-faviannn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-habil",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-hajirin",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-joshua",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-said",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-rrq-tora-addboy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-aj",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-izzshiki",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-lehtzy",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-loleal",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-superkenn",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-rrq-tora-yehezkiel",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-srg-innocent",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-srg-kramm",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-srg-sekys",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-srg-stormie",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-srg-unii",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-srg-yums",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-anaver",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-aran",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-drichel",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-keven",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-kevin",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlid-lyoni",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-daiki",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-jaypee",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-karltzy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-sanford",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-sanji",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tlph-teddy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-jowm",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-ryota",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-vin",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-yeyeniya",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-zaida",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-tnc-zehn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-bennyqt",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-kurtt",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-lansu",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-sensu1",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-sionnn",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-twph-tracy",
+   "kind": "player",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "pl-vms-clawkun",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-error404",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-eyymal",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-natco",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-sepat",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-sizkaa",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-zeno",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "pl-vms-zqeef",
+   "kind": "player",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "st-pl-ae-affan-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-alexander-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-dalvin-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-dingarai-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-halim-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-nino-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-ae-reyy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-emann-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-finn-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-miguel-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-morenooo-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-nnael-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-btr-shogun-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-hazle-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-itoshikesu-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-kayn-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-maybeee-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-octa-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-qinn-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-rulgood-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-dewa-shanee-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-alberttt-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-drianw-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-egatzy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-erlan-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-muezza-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-rendyyy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-evos-vell-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-aboyy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-audytzy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-febriii-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-frenzyy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-kennzyyskie-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-marcel-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-maykidss-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-geek-id-nazara-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-id-ryzaa-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-andoryuuu-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-aprho-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-febbb-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-jiizee-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-joshuaa-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-karss-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-navi-zeonn-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-kairi-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-kelra-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-kiboy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-killuaa-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-lutpi-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-sanz-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-onic-id-ssamuel-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-arthur-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-clayyy-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-demonkite-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-excellent99-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-faviannn-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-habil-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-hajirin-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-joshua-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-rrq-said-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-anaver-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-aran-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-drichel-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-keven-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-kevin-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "st-pl-tlid-lyoni-id18",
+   "kind": "player_stat",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-ac-my-awal",
+   "kind": "roster",
+   "level": "hold",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_PARTIAL"
+   ]
+  },
+  {
+   "id": "ro-ae-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-ae-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-apbr-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-btr-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-btr-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-btr-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-btrm-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-dewa-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-dewa-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-evos-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-evos-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-flash-my-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-flcn-mena-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-flcn-ph-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-flcn-ph-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-geek-id-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-geek-id-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-geekay-mena-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-ig-my-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-ignite-sg-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-navi-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-navi-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-omg-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-onic-id-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-onic-id-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-onic-id-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-onic-ph-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-pro-kh-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-rey-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-rora-ph-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-rrq-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-rrq-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-rrq-tora-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-srg-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "ro-srg-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-tlid-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "ROSTER_AFTER_START",
+    "SNAPSHOT_SUPERSEDED_BY_STATS"
+   ]
+  },
+  {
+   "id": "ro-tlid-statistik",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-tlph-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-tlph-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-tnc-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-twph-awal",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "ro-vms-awal",
+   "kind": "roster",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY",
+    "ROSTER_ALTERNATIVES"
+   ]
+  },
+  {
+   "id": "ro-vms-msc2026",
+   "kind": "roster",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-ac-my-s18-pauuu",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-ac-my-s18-sorapayung",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-ac-my-s18-wasabi",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-ae-s18-styx-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-ae-s18-xepher-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-apbr-s18-bitoy-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-apbr-s18-yobabz-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-btr-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-btr-s18-her-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-btr-s18-k-dot-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-btrm-s18-cody-banks",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-btrm-s18-kenji",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-btrm-s18-somnus",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-dewa-s18-laufeyson-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-dewa-s18-link-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-dewa-s18-right-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-evos-s18-aldo-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-evos-s18-bravo-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-mena-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-mena-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-ph-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-ph-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-ph-s18-duckey-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-ph-s18-moody-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-flcn-ph-s18-vr3n-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-geek-id-s18-erpang-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-geek-id-s18-vivy-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-geekay-mena-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-geekay-mena-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-ignite-sg-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-navi-s18-coaching-team",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-navi-s18-h-a-n-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-navi-s18-jacklee-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-navi-s18-ynot-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-omg-s18-lembot-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-omg-s18-wurah-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-id-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-id-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-id-s18-baloyskie-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-id-s18-cw-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-ph-s18-haze-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-ph-s18-pheww-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-onic-ph-s18-xy-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-pro-kh-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-pro-kh-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rey-s18-saintdelucaz",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-rey-s18-xinhan",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-rora-ph-s18-dex-star-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rora-ph-s18-master-the-basics-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rora-ph-s18-yecs-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rrq-s18-adi-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rrq-s18-caleb-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-rrq-tora-s18-haru",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-rrq-tora-s18-sasa",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-srg-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-srg-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-srg-s18-arcadia",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-srg-s18-ozoraveki",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-srg-s18-winter",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-tlid-s18-facehugger-analyst",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tlid-s18-honjaw-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tlph-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tlph-msc2026-manager",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tlph-s18-aeon-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tlph-s18-sn4p-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tnc-s18-e2max-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-tnc-s18-hito-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-twph-s18-eson-assistant",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-twph-s18-lyrick-head",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-vms-msc2026-head_coach",
+   "kind": "staff",
+   "level": "ready",
+   "reasons": []
+  },
+  {
+   "id": "co-vms-s18-p4kbet",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  },
+  {
+   "id": "co-vms-s18-valdo",
+   "kind": "staff",
+   "level": "ready_with_flags",
+   "reasons": [
+    "LOW_RELIABILITY_ONLY"
+   ]
+  }
+ ]
+}

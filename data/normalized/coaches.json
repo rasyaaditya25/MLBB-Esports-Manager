@@ -1,0 +1,2584 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "data/*.json + data/supplements/*.json",
+ "collectedAt": "2026-12-17",
+ "statusLabels": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "coaches": [
+  {
+   "id": "co-btr-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Theodorus \"Theonael\" Valendra Natanael",
+   "role": "head_coach",
+   "orgId": "btr",
+   "season": "MSC 2026",
+   "rosterId": "ro-btr-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-onic-id-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Calvin \"CW\" Winata",
+   "role": "manager",
+   "orgId": "onic-id",
+   "season": "MSC 2026",
+   "rosterId": "ro-onic-id-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-onic-id-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Paul Denver \"Coach Yeb\" Miranda",
+   "role": "head_coach",
+   "orgId": "onic-id",
+   "season": "MSC 2026",
+   "rosterId": "ro-onic-id-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-tlph-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Mitch \"Mitch\" Liwanag",
+   "role": "manager",
+   "orgId": "tlph",
+   "season": "MSC 2026",
+   "rosterId": "ro-tlph-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-tlph-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Ong \"Coach Aeon\" Wei Sheng",
+   "role": "head_coach",
+   "orgId": "tlph",
+   "season": "MSC 2026",
+   "rosterId": "ro-tlph-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-ph-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Aila Denise \"Adi\" Padilla",
+   "role": "manager",
+   "orgId": "flcn-ph",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-ph-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-ph-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Mohammad \"Moody\" Samal",
+   "role": "head_coach",
+   "orgId": "flcn-ph",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-ph-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Pook Kok \"OzoraVeki\" Sing",
+   "role": "manager",
+   "orgId": "srg",
+   "season": "MSC 2026",
+   "rosterId": "ro-srg-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Michael Angelo \"Coach Arcadia\" Bocabo",
+   "role": "head_coach",
+   "orgId": "srg",
+   "season": "MSC 2026",
+   "rosterId": "ro-srg-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-vms-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Afrindo \"G\" Valentino",
+   "role": "head_coach",
+   "orgId": "vms",
+   "season": "MSC 2026",
+   "rosterId": "ro-vms-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-pro-kh-msc2026-manager",
+   "dataClass": "fact",
+   "name": "SamZ",
+   "role": "manager",
+   "orgId": "pro-kh",
+   "season": "MSC 2026",
+   "rosterId": "ro-pro-kh-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-pro-kh-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Chhim \"CatGod\" Vitou",
+   "role": "head_coach",
+   "orgId": "pro-kh",
+   "season": "MSC 2026",
+   "rosterId": "ro-pro-kh-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-ignite-sg-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Ronnel Jayson \"Ransei\" Calinawan",
+   "role": "head_coach",
+   "orgId": "ignite-sg",
+   "season": "MSC 2026",
+   "rosterId": "ro-ignite-sg-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-geekay-mena-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Ihab \"MarashallNemesis\" Tarrafati",
+   "role": "manager",
+   "orgId": "geekay-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-geekay-mena-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-geekay-mena-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Mohamed Saeed \"Ghostarica\" Attia",
+   "role": "head_coach",
+   "orgId": "geekay-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-geekay-mena-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-mena-msc2026-manager",
+   "dataClass": "fact",
+   "name": "Amr Wafed \"Kakashi\" Yassein Hafez Elsayed",
+   "role": "manager",
+   "orgId": "flcn-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-mena-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-flcn-mena-msc2026-head_coach",
+   "dataClass": "fact",
+   "name": "Paolo \"Paoweeburn\" Lobaton",
+   "role": "head_coach",
+   "orgId": "flcn-mena",
+   "season": "MSC 2026",
+   "rosterId": "ro-flcn-mena-msc2026",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "wk_msc",
+      "name": "Wikipedia – MSC 2026 (roster turnamen)",
+      "url": "https://en.wikipedia.org/wiki/2026_MLBB_Mid_Season_Cup",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Peran \"Manager\"/\"Coach\" mengikuti kolom tabel sumber"
+   ]
+  },
+  {
+   "id": "co-srg-s18-arcadia",
+   "dataClass": "fact",
+   "name": "Arcadia",
+   "role": "head_coach",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-srg-s18-ozoraveki",
+   "dataClass": "fact",
+   "name": "OzoraVeki",
+   "role": "assistant_coach",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-srg-s18-winter",
+   "dataClass": "fact",
+   "name": "Winter",
+   "role": "analyst",
+   "orgId": "srg",
+   "season": "MPL MY S18",
+   "rosterId": "ro-srg-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-vms-s18-valdo",
+   "dataClass": "fact",
+   "name": "Valdo",
+   "role": "head_coach",
+   "orgId": "vms",
+   "season": "MPL MY S18",
+   "rosterId": "ro-vms-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-vms-s18-p4kbet",
+   "dataClass": "fact",
+   "name": "P4kbet",
+   "role": "staf_lain",
+   "orgId": "vms",
+   "season": "MPL MY S18",
+   "rosterId": "ro-vms-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rrq-tora-s18-sasa",
+   "dataClass": "fact",
+   "name": "Sasa",
+   "role": "head_coach",
+   "orgId": "rrq-tora",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rrq-tora-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rrq-tora-s18-haru",
+   "dataClass": "fact",
+   "name": "Haru",
+   "role": "assistant_coach",
+   "orgId": "rrq-tora",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rrq-tora-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-kenji",
+   "dataClass": "fact",
+   "name": "Kenji",
+   "role": "head_coach",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-cody-banks",
+   "dataClass": "fact",
+   "name": "Cody Banks",
+   "role": "assistant_coach",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-btrm-s18-somnus",
+   "dataClass": "fact",
+   "name": "Somnus",
+   "role": "analyst",
+   "orgId": "btrm",
+   "season": "MPL MY S18",
+   "rosterId": "ro-btrm-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rey-s18-saintdelucaz",
+   "dataClass": "fact",
+   "name": "SaintDeLucaz",
+   "role": "head_coach",
+   "orgId": "rey",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rey-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rey-s18-xinhan",
+   "dataClass": "fact",
+   "name": "XinHan",
+   "role": "assistant_coach",
+   "orgId": "rey",
+   "season": "MPL MY S18",
+   "rosterId": "ro-rey-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-sorapayung",
+   "dataClass": "fact",
+   "name": "SoraPayung",
+   "role": "head_coach",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-pauuu",
+   "dataClass": "fact",
+   "name": "Pauuu",
+   "role": "assistant_coach",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-ac-my-s18-wasabi",
+   "dataClass": "fact",
+   "name": "Wasabi",
+   "role": "analyst",
+   "orgId": "ac-my",
+   "season": "MPL MY S18",
+   "rosterId": "ro-ac-my-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "joytify",
+      "name": "Joytify – pratinjau MPL MY S18 (roster)",
+      "url": "https://www.joytify.com/blog/en-my/moba-mpl-malaysia-season-18-mlbb/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-navi-s18-coaching-team",
+   "dataClass": "fact",
+   "name": "Ynot, JackLee, Han",
+   "role": "coaching_team",
+   "orgId": "navi",
+   "season": "MPL ID S18",
+   "rosterId": null,
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dunia",
+      "name": "DuniaGames – pemenang MPL ID S18 Awards",
+      "url": "https://duniagames.co.id/amp/discover/article/deretan-pemenang-mpl-id-s18-awards/en",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Penghargaan \"Coaching Team of the Season\" S18; pembagian peran tidak dirinci"
+   ]
+  },
+  {
+   "id": "co-btr-s18-k-dot-head",
+   "dataClass": "fact",
+   "name": "K Dot",
+   "role": "head_coach",
+   "orgId": "btr",
+   "season": "MPL ID S18",
+   "rosterId": "ro-btr-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-btr-s18-her-assistant",
+   "dataClass": "fact",
+   "name": "Her",
+   "role": "assistant_coach",
+   "orgId": "btr",
+   "season": "MPL ID S18",
+   "rosterId": "ro-btr-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-onic-id-s18-cw-head",
+   "dataClass": "fact",
+   "name": "CW",
+   "role": "head_coach",
+   "orgId": "onic-id",
+   "season": "MPL ID S18",
+   "rosterId": "ro-onic-id-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "vcg_onic"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "vcg_onic",
+      "name": "VCGamers – roster resmi ONIC MPL ID S18",
+      "url": "https://www.vcgamers.com/news/?p=225080",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Di MSC 2026 (Jul) CW tercatat sebagai manajer; di roster S18 (Agu) sebagai head coach — beda musim, bukan konflik"
+   ]
+  },
+  {
+   "id": "co-onic-id-s18-baloyskie-assistant",
+   "dataClass": "fact",
+   "name": "Baloyskie",
+   "role": "assistant_coach",
+   "orgId": "onic-id",
+   "season": "MPL ID S18",
+   "rosterId": "ro-onic-id-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "vcg_onic"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "vcg_onic",
+      "name": "VCGamers – roster resmi ONIC MPL ID S18",
+      "url": "https://www.vcgamers.com/news/?p=225080",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-geek-id-s18-erpang-head",
+   "dataClass": "fact",
+   "name": "Erpang",
+   "role": "head_coach",
+   "orgId": "geek-id",
+   "season": "MPL ID S18",
+   "rosterId": "ro-geek-id-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-geek-id-s18-vivy-assistant",
+   "dataClass": "fact",
+   "name": "Vivy",
+   "role": "assistant_coach",
+   "orgId": "geek-id",
+   "season": "MPL ID S18",
+   "rosterId": "ro-geek-id-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tlid-s18-honjaw-head",
+   "dataClass": "fact",
+   "name": "Honjaw",
+   "role": "head_coach",
+   "orgId": "tlid",
+   "season": "MPL ID S18",
+   "rosterId": "ro-tlid-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tlid-s18-facehugger-analyst",
+   "dataClass": "fact",
+   "name": "Facehugger",
+   "role": "analyst",
+   "orgId": "tlid",
+   "season": "MPL ID S18",
+   "rosterId": "ro-tlid-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-evos-s18-aldo-head",
+   "dataClass": "fact",
+   "name": "Aldo",
+   "role": "head_coach",
+   "orgId": "evos",
+   "season": "MPL ID S18",
+   "rosterId": "ro-evos-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-evos-s18-bravo-analyst",
+   "dataClass": "fact",
+   "name": "Bravo",
+   "role": "analyst",
+   "orgId": "evos",
+   "season": "MPL ID S18",
+   "rosterId": "ro-evos-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-dewa-s18-right-head",
+   "dataClass": "fact",
+   "name": "Right",
+   "role": "head_coach",
+   "orgId": "dewa",
+   "season": "MPL ID S18",
+   "rosterId": "ro-dewa-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "dunia_rost"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "dunia_rost",
+      "name": "DuniaGames – roster lengkap 9 tim MPL ID S18",
+      "url": "https://duniagames.co.id/amp/discover/article/roster-mpl-id-s18-lengkap-susunan-9-tim-terbaru",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-dewa-s18-link-assistant",
+   "dataClass": "fact",
+   "name": "Link",
+   "role": "assistant_coach",
+   "orgId": "dewa",
+   "season": "MPL ID S18",
+   "rosterId": "ro-dewa-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "dunia_rost"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "dunia_rost",
+      "name": "DuniaGames – roster lengkap 9 tim MPL ID S18",
+      "url": "https://duniagames.co.id/amp/discover/article/roster-mpl-id-s18-lengkap-susunan-9-tim-terbaru",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-dewa-s18-laufeyson-analyst",
+   "dataClass": "fact",
+   "name": "Laufeyson",
+   "role": "analyst",
+   "orgId": "dewa",
+   "season": "MPL ID S18",
+   "rosterId": "ro-dewa-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "dunia_rost"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "dunia_rost",
+      "name": "DuniaGames – roster lengkap 9 tim MPL ID S18",
+      "url": "https://duniagames.co.id/amp/discover/article/roster-mpl-id-s18-lengkap-susunan-9-tim-terbaru",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Ejaan berbeda di DuniaGames: \"Lauffeyson\""
+   ]
+  },
+  {
+   "id": "co-ae-s18-xepher-head",
+   "dataClass": "fact",
+   "name": "Xepher",
+   "role": "head_coach",
+   "orgId": "ae",
+   "season": "MPL ID S18",
+   "rosterId": "ro-ae-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "vcg_ae"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "vcg_ae",
+      "name": "VCGamers – roster Alter Ego MPL ID S18",
+      "url": "https://www.vcgamers.com/news/en/mpl-s18-alter-ego-roster-and-week-1-schedule/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-ae-s18-styx-assistant",
+   "dataClass": "fact",
+   "name": "Styx",
+   "role": "assistant_coach",
+   "orgId": "ae",
+   "season": "MPL ID S18",
+   "rosterId": "ro-ae-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-navi-s18-ynot-head",
+   "dataClass": "fact",
+   "name": "YnoT",
+   "role": "head_coach",
+   "orgId": "navi",
+   "season": "MPL ID S18",
+   "rosterId": "ro-navi-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "vcg_navi"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "vcg_navi",
+      "name": "VCGamers – roster NAVI MPL ID S18",
+      "url": "https://www.vcgamers.com/news/en/mpl-id-season-18-navi-roster-and-week-2-schedule/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-navi-s18-jacklee-assistant",
+   "dataClass": "fact",
+   "name": "Jacklee",
+   "role": "assistant_coach",
+   "orgId": "navi",
+   "season": "MPL ID S18",
+   "rosterId": "ro-navi-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "vcg_navi"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "vcg_navi",
+      "name": "VCGamers – roster NAVI MPL ID S18",
+      "url": "https://www.vcgamers.com/news/en/mpl-id-season-18-navi-roster-and-week-2-schedule/",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-navi-s18-h-a-n-analyst",
+   "dataClass": "fact",
+   "name": "H a n",
+   "role": "analyst",
+   "orgId": "navi",
+   "season": "MPL ID S18",
+   "rosterId": "ro-navi-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rrq-s18-adi-head",
+   "dataClass": "fact",
+   "name": "Adi",
+   "role": "head_coach",
+   "orgId": "rrq",
+   "season": "MPL ID S18",
+   "rosterId": "ro-rrq-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "medcom_rrq"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "medcom_rrq",
+      "name": "Medcom – roster RRQ Hoshi MPL ID S18",
+      "url": "https://www.medcom.id/teknologi/esports/zNPRgyVk-roster-lengkap-rrq-hoshi-mpl-id-season-18-ada-demonkite-dan-clayyy",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rrq-s18-caleb-assistant",
+   "dataClass": "fact",
+   "name": "Caleb",
+   "role": "assistant_coach",
+   "orgId": "rrq",
+   "season": "MPL ID S18",
+   "rosterId": "ro-rrq-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [
+    "medcom_rrq"
+   ],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_id_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL ID S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-id-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     },
+     {
+      "id": "medcom_rrq",
+      "name": "Medcom – roster RRQ Hoshi MPL ID S18",
+      "url": "https://www.medcom.id/teknologi/esports/zNPRgyVk-roster-lengkap-rrq-hoshi-mpl-id-season-18-ada-demonkite-dan-clayyy",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tlph-s18-aeon-head",
+   "dataClass": "fact",
+   "name": "Aeon",
+   "role": "head_coach",
+   "orgId": "tlph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-tlph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tlph-s18-sn4p-assistant",
+   "dataClass": "fact",
+   "name": "SN4P",
+   "role": "assistant_coach",
+   "orgId": "tlph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-tlph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-flcn-ph-s18-duckey-head",
+   "dataClass": "fact",
+   "name": "Duckey",
+   "role": "head_coach",
+   "orgId": "flcn-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-flcn-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-flcn-ph-s18-moody-assistant",
+   "dataClass": "fact",
+   "name": "Moody",
+   "role": "assistant_coach",
+   "orgId": "flcn-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-flcn-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-flcn-ph-s18-vr3n-analyst",
+   "dataClass": "fact",
+   "name": "VR3N",
+   "role": "analyst",
+   "orgId": "flcn-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-flcn-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-onic-ph-s18-pheww-head",
+   "dataClass": "fact",
+   "name": "Pheww",
+   "role": "head_coach",
+   "orgId": "onic-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-onic-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-onic-ph-s18-haze-assistant",
+   "dataClass": "fact",
+   "name": "Haze",
+   "role": "assistant_coach",
+   "orgId": "onic-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-onic-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-onic-ph-s18-xy-analyst",
+   "dataClass": "fact",
+   "name": "Xy",
+   "role": "analyst",
+   "orgId": "onic-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-onic-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-omg-s18-wurah-head",
+   "dataClass": "fact",
+   "name": "Wurah",
+   "role": "head_coach",
+   "orgId": "omg",
+   "season": "MPL PH S18",
+   "rosterId": "ro-omg-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-omg-s18-lembot-assistant",
+   "dataClass": "fact",
+   "name": "Lembot",
+   "role": "assistant_coach",
+   "orgId": "omg",
+   "season": "MPL PH S18",
+   "rosterId": "ro-omg-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rora-ph-s18-master-the-basics-head",
+   "dataClass": "fact",
+   "name": "Master the Basics",
+   "role": "head_coach",
+   "orgId": "rora-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-rora-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rora-ph-s18-dex-star-assistant",
+   "dataClass": "fact",
+   "name": "Dex Star",
+   "role": "assistant_coach",
+   "orgId": "rora-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-rora-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-rora-ph-s18-yecs-analyst",
+   "dataClass": "fact",
+   "name": "Yecs",
+   "role": "analyst",
+   "orgId": "rora-ph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-rora-ph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": [
+    "Yecs juga terdaftar sebagai pemain cadangan (Flex); peran ganda menurut sumber"
+   ]
+  },
+  {
+   "id": "co-twph-s18-lyrick-head",
+   "dataClass": "fact",
+   "name": "Lyrick",
+   "role": "head_coach",
+   "orgId": "twph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-twph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-twph-s18-eson-assistant",
+   "dataClass": "fact",
+   "name": "ESON",
+   "role": "assistant_coach",
+   "orgId": "twph",
+   "season": "MPL PH S18",
+   "rosterId": "ro-twph-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-apbr-s18-bitoy-head",
+   "dataClass": "fact",
+   "name": "Bitoy",
+   "role": "head_coach",
+   "orgId": "apbr",
+   "season": "MPL PH S18",
+   "rosterId": "ro-apbr-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-apbr-s18-yobabz-assistant",
+   "dataClass": "fact",
+   "name": "Yobabz",
+   "role": "assistant_coach",
+   "orgId": "apbr",
+   "season": "MPL PH S18",
+   "rosterId": "ro-apbr-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tnc-s18-e2max-head",
+   "dataClass": "fact",
+   "name": "E2MAX",
+   "role": "head_coach",
+   "orgId": "tnc",
+   "season": "MPL PH S18",
+   "rosterId": "ro-tnc-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  },
+  {
+   "id": "co-tnc-s18-hito-assistant",
+   "dataClass": "fact",
+   "name": "Hito",
+   "role": "assistant_coach",
+   "orgId": "tnc",
+   "season": "MPL PH S18",
+   "rosterId": "ro-tnc-awal",
+   "history": {
+    "value": null,
+    "status": "unavailable"
+   },
+   "assets": {
+    "photo": {
+     "url": null,
+     "placeholder": "default-person",
+     "status": "permission_required"
+    }
+   },
+   "corroboratedBy": [],
+   "provenance": {
+    "sources": [
+     {
+      "id": "dot_ph_rost",
+      "name": "Dot Esports – daftar roster dan staf MPL PH S18",
+      "url": "https://dotesports.com/mobile-legends/news/mpl-ph-season-18-rosters-teams-players",
+      "status": "verified_secondary"
+     }
+    ],
+    "collectedAt": "2026-12-17",
+    "status": "verified_secondary"
+   },
+   "notes": []
+  }
+ ]
+}

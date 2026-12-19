@@ -1,0 +1,47 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "data/*.json + data/supplements/*.json",
+ "collectedAt": "2026-12-17",
+ "statusLabels": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "status": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "lane": [
+  "exp",
+  "jungle",
+  "mid",
+  "gold",
+  "roam",
+  "flex"
+ ],
+ "rosterSlot": [
+  "starter",
+  "substitute",
+  "rotation",
+  "loan",
+  "unknown"
+ ],
+ "staffRole": [
+  "head_coach",
+  "assistant_coach",
+  "analyst",
+  "manager",
+  "coaching_team",
+  "staf_lain"
+ ],
+ "dataClass": {
+  "fact": "Dilaporkan sumber",
+  "derived": "Dihitung dari fakta (bisa dihitung ulang)",
+  "simulation": "Atribut game; bukan fakta; tidak boleh ada di berkas faktual"
+ }
+}

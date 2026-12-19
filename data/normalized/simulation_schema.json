@@ -1,0 +1,104 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "data/*.json + data/supplements/*.json",
+ "collectedAt": "2026-12-17",
+ "statusLabels": {
+  "verified_official": "Verified Official",
+  "verified_secondary": "Verified Secondary",
+  "unverified": "Unverified",
+  "unavailable": "Unavailable",
+  "permission_required": "Permission Required"
+ },
+ "note": "Skema atribut SIMULASI. Nilai belum dibuat. Atribut ini bukan fakta dan harus disimpan di tabel/berkas terpisah dari data faktual.",
+ "attributes": [
+  {
+   "name": "overallRating",
+   "dataClass": "simulation",
+   "range": "1-100",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "potential",
+   "dataClass": "simulation",
+   "range": "1-100",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "laneSkill",
+   "dataClass": "simulation",
+   "range": "1-100 per lane",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "heroProficiency",
+   "dataClass": "simulation",
+   "range": "0-100 per hero",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "morale",
+   "dataClass": "simulation",
+   "range": "0-100",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "chemistry",
+   "dataClass": "simulation",
+   "range": "0-100 per pasangan",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "fatigue",
+   "dataClass": "simulation",
+   "range": "0-100",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "form",
+   "dataClass": "simulation",
+   "range": "-10..10",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "salary",
+   "dataClass": "simulation",
+   "range": "mata uang game",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "marketValue",
+   "dataClass": "simulation",
+   "range": "mata uang game",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "contractEnd",
+   "dataClass": "simulation",
+   "range": "tanggal game",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  },
+  {
+   "name": "personality",
+   "dataClass": "simulation",
+   "range": "enum",
+   "origin": "game_generated",
+   "requires": "belum ditentukan (Tahap desain game)"
+  }
+ ],
+ "rules": [
+  "Tidak ada atribut simulasi di berkas faktual (divalidasi otomatis).",
+  "Statistik nyata boleh menjadi masukan awal rating, tetapi hasilnya tetap berlabel simulasi.",
+  "Gaji dan nilai kontrak selalu simulasi (SRS bagian 6)."
+ ]
+}

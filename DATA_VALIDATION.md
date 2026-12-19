@@ -76,3 +76,35 @@ Status pemain: 179 sekunder, 8 resmi (hanya muncul di statistik resmi), 1 belum 
 - Negara asal, tahun berdiri, warna, dan identitas visual organisasi.
 - Halaman tim resmi tiap liga (`/teams`) belum dibaca; kemungkinan menjadi sumber roster resmi.
 - Logo dan foto: 44 logo dan 188 foto seluruhnya placeholder (`perlu_izin_aset`).
+
+# Tahap 4 — validasi dan normalisasi
+Diperiksa 17 Desember 2026. Hasil rinci: DATA_QUALITY_REPORT.md; tindakan: DATA_FIXES_NEEDED.md.
+
+## Alur dan skrip
+`python3 scripts/run_validation.py` menjalankan: `normalize_data.py` (mentah → `data/normalized/`) → `validate_competitions.py` → `validate_players.py` → `validate_quality.py --write-reports`. Hasil: **26.640 pemeriksaan kualitas, 0 error, 90 peringatan, 83 info**; validator Tahap 2 dan 3 tetap lulus. Uji sensitivitas: 12 kesalahan sengaja (angka statistik, KDA, status resmi palsu, URL logo, atribut simulasi, nama ganda, lane ganda, pemain di dua organisasi, URL http, domain resmi palsu, tanpa sumber) semuanya terdeteksi.
+
+## Status data (kosakata baru)
+| Lama | Baru | Aturan |
+|---|---|---|
+| resmi | Verified Official | hanya bila semua sumber berdomain resmi (`en.moonton.com`, `id-mpl.com`) |
+| sekunder | Verified Secondary | dilaporkan sumber tepercaya; bukan bukti independen |
+| belum_terverifikasi | Unverified | klaim ambigu |
+| tidak_tersedia | Unavailable | tidak ditemukan |
+| perlu_izin_aset | Permission Required | semua logo, foto; hanya placeholder |
+Data mentah tetap memakai istilah lama; yang dinormalisasi memakai kode `verified_official`, `verified_secondary`, `unverified`, `unavailable`, `permission_required`.
+
+## Keputusan normalisasi
+- **Ryzaa dipisah** menjadi dua record (Vitality/MSC dan EVOS/S18) dengan `possibleSameAs` berstatus Unverified. Penggabungan di Tahap 3 dibatalkan karena tidak ada pernyataan sumber.
+- **Koyl digabung dengan Koyly** (PRO Esports di MSC → Aurora PH): Dot Esports menyatakannya eksplisit.
+- **Nama organisasi:** nama sumber dipertahankan (dibutuhkan untuk mencocokkan peserta edisi); `displayName` memberi kode region pada merek lintas region (ONIC ID/PH, Team Liquid ID/PH, Team Falcons PH/MENA, Team Flash MY/KH). Hubungan antar-organisasi satu merek berstatus Unverified dan tidak digabung.
+- **Nickname:** `display` memakai ejaan statistik resmi bila ada; kapitalisasi seluruhnya huruf besar diturunkan ke Title Case dan ditandai `caseDerived`. Alias dalam game (ARFY, YAZUKEE) disimpan terpisah (`inGameAliases`). 7 nickname memiliki varian berbeda huruf dan ditandai `confidence: medium`.
+- **Roster:** nama kolom dibuat konsisten (`snapshotType`, `snapshotDate`, `slot`); roster ID/PH kini bersumber dua halaman Dot Esports dengan tanggal 20 Agu 2026. Untuk ID, tanggal itu setelah musim dimulai (14 Agu), jadi bukan roster pra-musim murni.
+- **Fakta vs simulasi:** berkas faktual tidak boleh memuat atribut simulasi (rating, potential, morale, chemistry, gaji, nilai pasar, dsb.), divalidasi otomatis. Skema atribut simulasi ada di `simulation_schema.json` tanpa nilai. Angka turunan (rata-rata kill, dll.) diberi label `derived`.
+
+## Data yang ditambahkan di Tahap 4 (penutup celah)
+- 39 staf pelatih S18 (20 ID, 19 PH) dari dua halaman roster Dot Esports; 10 di antaranya didukung sumber kedua.
+- 9 pernyataan transfer di `data/supplements/stage4_transfers.json`: 3 eksplisit, 2 gabungan dua sumber, 4 hanya kesamaan nickname (Unverified).
+- Klasemen dan hasil playoff ID S18 (`id_s18_results.json`) hanya untuk validasi silang statistik.
+
+## Temuan yang tidak dapat diselesaikan dari sumber yang ada
+Lihat DATA_FIXES_NEEDED.md. Ringkas: 15 organisasi KH/SG/MENA tanpa roster; roster AC Esports sebagian; 59 record hanya bersumber situs berkeandalan rendah (terutama roster MY); 7 ejaan nickname meragukan; 4 label lane pada statistik resmi tidak cocok dengan jumlah game tim (EVOS, ONIC).
